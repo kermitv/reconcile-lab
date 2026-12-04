@@ -1,0 +1,5 @@
+[
+  {"id":"b1","date":"2026-12-01","amount":-42.50,"desc":"AMZN Mktp US"},
+  {"id":"b2","date":"2026-12-02","amount":-15.99,"desc":"NETFLIX.COM"},
+  {"id":"b3","date":"2026-12-03","amount":1200.00,"desc":"PAYROLL ACME"}
+]

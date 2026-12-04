@@ -1,0 +1,1 @@
+Reconcile each bank transaction to at most one app transaction. Return ONLY a raw JSON array with exactly one object per bank transaction. Keys: bank_id, app_id (null if no match), confidence (0-1), reason. Rules: exact or ±0.01 amount, date ±1 day, description similarity. Do not repeat bank_ids. Do not add extra objects.
