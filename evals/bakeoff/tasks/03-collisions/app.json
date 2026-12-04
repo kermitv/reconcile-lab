@@ -1,0 +1,6 @@
+[
+  {"id":"a1","date":"2026-12-10","amount":-2.99,"desc":"Apple"},
+  {"id":"a2","date":"2026-12-10","amount":-14.99,"desc":"Apple"},
+  {"id":"a3","date":"2026-12-10","amount":-129.00,"desc":"Apple"},
+  {"id":"a4","date":"2026-12-11","amount":-42.50,"desc":"Amazon Marketplace"}
+]

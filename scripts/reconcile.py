@@ -25,6 +25,7 @@ load_mlx_env()
 # "default_model" is the model ./start-mlx.sh was started with.
 MODEL = os.environ.get("MLX_MODEL", "default_model")
 URL = os.environ.get("MLX_URL", "http://localhost:8080/v1/chat/completions")
+MAX_TOKENS = int(os.environ.get("MLX_MAX_TOKENS", "300"))
 PROMPT = open(os.path.join(ROOT, "prompts/reconcile.txt")).read().strip()
 
 def reconcile(bank, app):
@@ -32,7 +33,7 @@ def reconcile(bank, app):
     body = json.dumps({
         "model": MODEL,
         "messages": [{"role": "user", "content": content}],
-        "max_tokens": 300,
+        "max_tokens": MAX_TOKENS,
         "temperature": 0.0
     }).encode()
     req = urllib.request.Request(URL, data=body, headers={"Content-Type": "application/json"})

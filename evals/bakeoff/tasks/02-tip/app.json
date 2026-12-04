@@ -1,0 +1,5 @@
+[
+  {"id":"a1","date":"2026-12-01","amount":-42.50,"desc":"Amazon Marketplace"},
+  {"id":"a2","date":"2026-12-02","amount":-16.00,"desc":"Netflix"},
+  {"id":"a3","date":"2026-12-05","amount":-48.00,"desc":"Noodle Bar"}
+]

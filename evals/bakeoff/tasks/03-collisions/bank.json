@@ -1,0 +1,7 @@
+[
+  {"id":"b1","date":"2026-12-10","amount":-2.99,"desc":"APPLE.COM/BILL"},
+  {"id":"b2","date":"2026-12-10","amount":-14.99,"desc":"APPLE.COM/BILL"},
+  {"id":"b3","date":"2026-12-10","amount":-129.00,"desc":"APPLE.COM/BILL"},
+  {"id":"b4","date":"2026-12-11","amount":-42.50,"desc":"AMZN Mktp US"},
+  {"id":"b5","date":"2026-12-11","amount":-42.50,"desc":"AMZN Web Services"}
+]

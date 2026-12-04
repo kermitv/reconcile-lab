@@ -1,4 +1,5 @@
 mlx.env
+evals/bakeoff/models.local.json
 .venv/
 __pycache__/
 *.pyc

@@ -1,0 +1,32 @@
+{
+  "ready": [
+    {
+      "slug": "qwen25-coder-32b",
+      "repo": "mlx-community/Qwen2.5-Coder-32B-Instruct-4bit"
+    },
+    {
+      "slug": "qwen25-instruct-32b",
+      "repo": "mlx-community/Qwen2.5-32B-Instruct-4bit"
+    },
+    {
+      "slug": "qwen35-27b",
+      "repo": "mlx-community/Qwen3.5-27B-4bit"
+    },
+    {
+      "slug": "deepseek-r1-distill-32b",
+      "repo": "mlx-community/DeepSeek-R1-Distill-Qwen-32B-4bit"
+    }
+  ],
+  "later": [
+    {
+      "slug": "inkling-2-mini",
+      "repo": "netprojects/Inkling-2-Mini-MLX-4-8bit",
+      "needs": "MLX-VLM 0.8.1 or newer. The installed mlx-lm 0.32.2 cannot load it."
+    },
+    {
+      "slug": "qwen3-coder-30b-a3b",
+      "repo": "mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit",
+      "needs": "Download only if the 32B coder wins tasks 2–4 and you want a faster coder beside it."
+    }
+  ]
+}
