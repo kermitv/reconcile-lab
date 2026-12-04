@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -44,4 +44,8 @@ def reconcile(bank, app):
 if __name__ == "__main__":
     bank = json.load(open(sys.argv[1]))
     app = json.load(open(sys.argv[2]))
-    print(reconcile(bank, app))
+    started = time.perf_counter()
+    reply = reconcile(bank, app)
+    elapsed = time.perf_counter() - started
+    print(f"seconds: {elapsed:.3f}")
+    print(reply)

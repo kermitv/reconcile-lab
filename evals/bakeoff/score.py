@@ -4,7 +4,29 @@ import json
 import sys
 
 
+def reply_text(raw):
+    lines = raw.splitlines()
+    index = 0
+    while index < len(lines) and lines[index].startswith(("slug:", "task:", "seconds:")):
+        index += 1
+    if index and index < len(lines) and lines[index] == "":
+        index += 1
+    if index:
+        return "\n".join(lines[index:])
+    return raw
+
+
+def is_raw_array(text):
+    try:
+        parsed = json.loads(text.strip())
+    except json.JSONDecodeError:
+        return False
+    return isinstance(parsed, list)
+
+
 def load_rows(text):
+    if is_raw_array(text):
+        return json.loads(text.strip())
     start = text.find("[")
     end = text.rfind("]")
     if start == -1 or end < start:
@@ -50,29 +72,38 @@ def score(expected, rows):
     return problems, false_links, misses
 
 
+def report(expected, reply):
+    lines = []
+    wrapped = not is_raw_array(reply)
+    try:
+        rows = load_rows(reply)
+    except (ValueError, json.JSONDecodeError) as exc:
+        return f"fail schema: {exc}\n", 1
+    problems, false_links, misses = score(expected, rows)
+    for item in problems:
+        lines.append(f"schema: {item}")
+    for item in false_links:
+        lines.append(f"false link: {item}")
+    for item in misses:
+        lines.append(f"miss: {item}")
+    if wrapped:
+        lines.append("wrapped")
+    if problems or false_links or misses:
+        lines.append("fail")
+        return "\n".join(lines) + "\n", 1
+    lines.append("pass")
+    return "\n".join(lines) + "\n", 0
+
+
 def main():
     if len(sys.argv) < 2:
         print("usage: score.py expected.json [output.txt]", file=sys.stderr)
         return 2
     expected = json.load(open(sys.argv[1]))
     raw = open(sys.argv[2]).read() if len(sys.argv) > 2 else sys.stdin.read()
-    try:
-        rows = load_rows(raw)
-    except (ValueError, json.JSONDecodeError) as exc:
-        print(f"fail schema: {exc}")
-        return 1
-    problems, false_links, misses = score(expected, rows)
-    for item in problems:
-        print(f"schema: {item}")
-    for item in false_links:
-        print(f"false link: {item}")
-    for item in misses:
-        print(f"miss: {item}")
-    if problems or false_links or misses:
-        print("fail")
-        return 1
-    print("pass")
-    return 0
+    text, code = report(expected, reply_text(raw))
+    sys.stdout.write(text)
+    return code
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@ Compare local models on four reconcile tasks. The prompt stays `prompts/reconcil
 
 A wrong link fails the task. A missed true match fails it too. Read wrong links first.
 
-Grok 4.7 runs the same four files later, as another column. It does not write the answer keys.
+This slice is the four local models. Grok 4.7 is a later quality pass on the same files, and only if the local grid leaves a decision you cannot make. It does not write the answer keys, and its clock is not compared.
 
 ## Tasks
 
@@ -41,30 +41,33 @@ From the repo root, for one snapshot path in `models.local.json`:
 MLX_MODEL=<snapshot> ./start-mlx.sh
 ```
 
-Wait until the log says the server is listening. In a second terminal:
+Wait until the log says the server is listening. In a second terminal, run all four tasks for that slug:
 
 ```bash
-MLX_MODEL=default_model MLX_MAX_TOKENS=1024 \
-  python scripts/reconcile.py \
-  evals/bakeoff/tasks/01-contract/bank.json \
-  evals/bakeoff/tasks/01-contract/app.json
+python evals/bakeoff/run.py qwen25-coder-32b
 ```
 
-`default_model` keeps `mlx.env` from sending the coder path. `MLX_MAX_TOKENS=1024` leaves room for a thinking model to finish the array. The script still defaults to 300 for ordinary runs.
+The runner asks the server for `default_model`, so `mlx.env` does not send the coder path, and it allows 1024 tokens. `scripts/reconcile.py` still defaults to 300 outside this runner. It prints the task name when a call starts and the verdict when that call finishes.
 
-If the server never listens, or the smoke reply is empty, stop. Mark that model blocked and move on. Record the peak memory printed at load, then run the other three tasks on that same server. Stop the server before the next model.
+If the server is not listening, the runner stops and writes nothing. Otherwise it writes:
 
-Save output as `evals/bakeoff/results/<task>-<slug>.txt`. That directory is created when you run.
+- `evals/bakeoff/results/<slug>.memory.txt` once, with the server process's resident memory
+- `evals/bakeoff/results/<task>-<slug>.txt` for each task, with the slug, task name, `seconds:` for that call, and the reply
+- `evals/bakeoff/results/<task>-<slug>.score.txt` with the scorer's lines
+
+Stop the server before the next model.
 
 ## Score
+
+`pass` means the bank ids match the key, the app ids match, none are reused, and the four keys are present. The scorer ignores `slug:`, `task:`, and `seconds:` lines. `wrapped` means the reply itself is not a raw JSON array. A right answer inside a thinking trace still prints `pass`, with `wrapped` above it. That is a contract problem for the finance app. `false link` is the line to read first.
+
+To score a saved reply again:
 
 ```bash
 python evals/bakeoff/score.py \
   evals/bakeoff/tasks/02-tip/expected.json \
   evals/bakeoff/results/02-tip-qwen25-coder-32b.txt
 ```
-
-`pass` means the bank ids match the key, the app ids match, none are reused, and the four keys are present. Prose around the array still fails when the decisions are wrong, and a right decision wrapped in prose is a contract problem worth noting in the results file even if the decisions pass. `false link` is the line to read first.
 
 ## Grid
 
@@ -76,4 +79,3 @@ Fill this after the runs. `pass` or the bank id that failed.
 | qwen25-instruct-32b | | | | |
 | qwen35-27b | | | | |
 | deepseek-r1-distill-32b | | | | |
-| grok-4.7 | | | | |
