@@ -3,11 +3,12 @@
 Experiments with local MLX for bank/app transaction reconciliation.
 
 ## Setup
-- MLX server running on http://localhost:8080
-- Model path: /Users/kermitv/Models/mlx/models--mlx-community--Qwen2.5-Coder-32B-Instruct-4bit/snapshots/d1e3b690c8e225d7795bccddf971ca6be68b2012
+- Copy `mlx.env.example` to `mlx.env` and set `MLX_MODEL` to a Hugging Face repo id or a local model directory. Set `MLX_VENV` if `mlx-lm` is not installed in `.venv`.
+- `./start-mlx.sh` serves that model on port 8080 (`MLX_PORT` to change it).
 
 ## Quick test
-cd ~/Projects/reconcile-lab
+From the repo root, with the server already running:
+
 python scripts/reconcile.py data/bank_sample.json data/app_sample.json
 
 ## What we learned
@@ -22,10 +23,9 @@ The reconcile script talks to an MLX server on port 8080. Start that server in o
 ./start-mlx.sh
 ```
 
-In a second terminal, activate the same venv the server uses, then run a sample reconciliation. Output is printed to the terminal.
+In a second terminal, from the repo root, run a sample reconciliation. Output is printed to the terminal. The request uses `MLX_URL` when set, otherwise `http://localhost:8080/v1/chat/completions`. If `MLX_MODEL` is unset, the script asks the server for `default_model`, which is the model the server was started with.
 
 ```bash
-source ~/Scratch/mlx-env/bin/activate
 python scripts/reconcile.py data/bank_sample.json data/app_sample.json
 ```
 

@@ -1,9 +1,31 @@
 #!/usr/bin/env python3
-import json, sys, urllib.request
+import json, os, sys, urllib.request
 
-MODEL = "/Users/kermitv/Models/mlx/models--mlx-community--Qwen2.5-Coder-32B-Instruct-4bit/snapshots/d1e3b690c8e225d7795bccddf971ca6be68b2012"
-URL = "http://localhost:8080/v1/chat/completions"
-PROMPT = open("prompts/reconcile.txt").read().strip()
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def load_mlx_env():
+    path = os.path.join(ROOT, "mlx.env")
+    if not os.path.isfile(path):
+        return
+    with open(path) as fh:
+        for line in fh:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.strip()
+            value = os.path.expanduser(value.strip().strip("'\""))
+            if key and key not in os.environ:
+                os.environ[key] = value
+
+
+load_mlx_env()
+
+# "default_model" is the model ./start-mlx.sh was started with.
+MODEL = os.environ.get("MLX_MODEL", "default_model")
+URL = os.environ.get("MLX_URL", "http://localhost:8080/v1/chat/completions")
+PROMPT = open(os.path.join(ROOT, "prompts/reconcile.txt")).read().strip()
 
 def reconcile(bank, app):
     content = f"{PROMPT}\n\nBank: {json.dumps(bank)}\nApp: {json.dumps(app)}"
