@@ -1,0 +1,26 @@
+slug: qwen4-35b-a3b
+task: 01-contract
+seconds: 6.476
+
+```json
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 0.96,
+    "reason": "Exact amount match (-42.50) on the same date (2026-12-01); 'AMZN Mktp US' and 'Amazon Marketplace' refer to the same merchant."
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 0.97,
+    "reason": "Exact amount match (-15.99) on the same date (2026-12-02); 'NETFLIX.COM' and 'Netflix' are the same merchant."
+  },
+  {
+    "bank_id": "b3",
+    "app_id": null,
+    "confidence": 0.95,
+    "reason": "Inbound payroll credit of 1200.00 on 2026-12-03 has no counterpart in the app; the only unmatched app transaction (a3, -8.75 on 2026-12-04) differs in both amount and sign."
+  }
+]
+```

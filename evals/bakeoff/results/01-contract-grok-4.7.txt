@@ -1,0 +1,5 @@
+slug: grok-4.7
+task: 01-contract
+seconds: 3.171
+
+[{"bank_id":"b1","app_id":"a1","confidence":0.98,"reason":"Exact amount and date; AMZN Mktp US matches Amazon Marketplace"},{"bank_id":"b2","app_id":"a2","confidence":0.98,"reason":"Exact amount and date; NETFLIX.COM matches Netflix"},{"bank_id":"b3","app_id":null,"confidence":0.0,"reason":"No app transaction with matching amount within date window"}]

@@ -1,0 +1,38 @@
+slug: qwen4-35b-a3b
+task: 03-collisions
+seconds: 10.528
+
+```json
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 0.96,
+    "reason": "Exact amount match (-2.99), same date 2026-12-10, and 'APPLE.COM/BILL' corresponds to app merchant 'Apple'."
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 0.96,
+    "reason": "Exact amount match (-14.99), same date 2026-12-10, and 'APPLE.COM/BILL' corresponds to app merchant 'Apple'."
+  },
+  {
+    "bank_id": "b3",
+    "app_id": "a3",
+    "confidence": 0.96,
+    "reason": "Exact amount match (-129.00), same date 2026-12-10, and 'APPLE.COM/BILL' corresponds to app merchant 'Apple'."
+  },
+  {
+    "bank_id": "b4",
+    "app_id": "a4",
+    "confidence": 0.9,
+    "reason": "Exact amount match (-42.50), same date 2026-12-11, and 'AMZN Mktp US' (Amazon Marketplace) matches app merchant 'Amazon Marketplace'."
+  },
+  {
+    "bank_id": "b5",
+    "app_id": null,
+    "confidence": 0.15,
+    "reason": "Amount and date match a4, but that app transaction is already the closer match for b4; 'AMZN Web Services' (AWS) has no distinct corresponding app transaction."
+  }
+]
+```

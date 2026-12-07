@@ -1,0 +1,28 @@
+slug: deepseek-r1-distill-32b
+task: 01-contract
+seconds: 32.313
+
+
+
+```json
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 0.95,
+    "reason": "Exact amount, same date, similar description"
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 0.99,
+    "reason": "Exact amount, same date, similar description"
+  },
+  {
+    "bank_id": "b3",
+    "app_id": null,
+    "confidence": 0,
+    "reason": "No matching app transaction found"
+  }
+]
+```

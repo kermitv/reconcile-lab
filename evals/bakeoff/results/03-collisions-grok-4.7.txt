@@ -1,0 +1,5 @@
+slug: grok-4.7
+task: 03-collisions
+seconds: 4.177
+
+[{"bank_id":"b1","app_id":"a1","confidence":0.98,"reason":"Exact amount and date; Apple bill matches Apple"},{"bank_id":"b2","app_id":"a2","confidence":0.98,"reason":"Exact amount and date; Apple bill matches Apple"},{"bank_id":"b3","app_id":"a3","confidence":0.98,"reason":"Exact amount and date; Apple bill matches Apple"},{"bank_id":"b4","app_id":"a4","confidence":0.95,"reason":"Exact amount and date; AMZN Mktp matches Amazon Marketplace"},{"bank_id":"b5","app_id":null,"confidence":0.0,"reason":"Amount and date match a4 but description is AWS not Marketplace, and a4 already used"}]

@@ -1,0 +1,5 @@
+slug: qwen35-27b
+task: 01-contract
+seconds: 34.706
+
+ERROR: 'NoneType' object has no attribute 'strip'

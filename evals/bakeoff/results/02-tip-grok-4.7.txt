@@ -1,0 +1,5 @@
+slug: grok-4.7
+task: 02-tip
+seconds: 5.033
+
+[{"bank_id":"b1","app_id":"a1","confidence":0.98,"reason":"Exact amount and date; AMZN Mktp matches Amazon Marketplace"},{"bank_id":"b2","app_id":"a2","confidence":0.95,"reason":"Amount within 0.01, same date, Netflix description match"},{"bank_id":"b3","app_id":null,"confidence":0,"reason":"Amount differs by 8.40, outside ±0.01"}]

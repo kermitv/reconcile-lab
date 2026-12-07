@@ -1,0 +1,5 @@
+slug: qwen25-instruct-32b
+task: 04-refunds
+seconds: 3.276
+
+[{"bank_id": "b1", "app_id": "a1", "confidence": 0.95, "reason": "Exact amount match, date match, similar description"}, {"bank_id": "b2", "app_id": "a2", "confidence": 0.95, "reason": "Exact amount match, date match, similar description"}]

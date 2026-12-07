@@ -4,7 +4,7 @@ Compare local models on four reconcile tasks. The prompt stays `prompts/reconcil
 
 A wrong link fails the task. A missed true match fails it too. Read wrong links first.
 
-This slice is the four local models. Grok 4.7 is a later quality pass on the same files, and only if the local grid leaves a decision you cannot make. It does not write the answer keys, and its clock is not compared.
+This slice is the four local models. Grok 4.7 can be scored on the same files as a frontier baseline. It does not write the answer keys, and its clock is not compared.
 
 ## Tasks
 
@@ -55,7 +55,13 @@ If the server is not listening, the runner stops and writes nothing. Otherwise i
 - `evals/bakeoff/results/<task>-<slug>.txt` for each task, with the slug, task name, `seconds:` for that call, and the reply
 - `evals/bakeoff/results/<task>-<slug>.score.txt` with the scorer's lines
 
-Stop the server before the next model.
+Stop the server before the next local model.
+
+A remote entry in `models.local.json` can set `url`, `model`, and `api_key_env`. The runner sends that key as a bearer token and does not require the local server. The key stays in the environment.
+
+```bash
+python evals/bakeoff/run.py grok-4.7
+```
 
 ## Score
 

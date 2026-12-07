@@ -23,6 +23,38 @@ TASKS = BAKE / "tasks"
 RESULTS = BAKE / "results"
 
 
+def configure(entry):
+    """Point reconcile at a local server or a remote chat endpoint.
+
+    A string entry is a local snapshot and keeps requesting default_model.
+    An object may set url, model, and api_key_env. The key stays in the
+    environment named by api_key_env. Returns an error string, or None.
+    """
+    os.environ.pop("MLX_API_KEY", None)
+    if isinstance(entry, str):
+        os.environ["MLX_MODEL"] = "default_model"
+        return None
+    if not isinstance(entry, dict):
+        return "model entry must be a snapshot path or an object"
+    os.environ["MLX_MODEL"] = entry.get("model") or "default_model"
+    if entry.get("url"):
+        os.environ["MLX_URL"] = entry["url"]
+    key_env = entry.get("api_key_env")
+    if key_env:
+        token = os.environ.get(key_env, "")
+        if not token:
+            return f"Set {key_env} in the environment."
+        os.environ["MLX_API_KEY"] = token
+    return None
+
+
+def is_remote(entry):
+    if not isinstance(entry, dict) or not entry.get("url"):
+        return False
+    host = urlparse(entry["url"]).hostname
+    return host not in {None, "localhost", "127.0.0.1", "::1"}
+
+
 def server_resident():
     url = os.environ.get("MLX_URL", "http://localhost:8080/v1/chat/completions")
     port = urlparse(url).port or 8080
@@ -88,12 +120,21 @@ def main():
     if slug not in local:
         print(f"unknown slug {slug}", file=sys.stderr)
         return 2
-    resident = server_resident()
-    if resident is None:
-        print("MLX server is not listening. Start it, then run this again.", file=sys.stderr)
-        return 1
+    entry = local[slug]
+    error = configure(entry)
+    if error:
+        print(error, file=sys.stderr)
+        return 2
     RESULTS.mkdir(parents=True, exist_ok=True)
-    memory_path = write_memory(slug, resident)
+    if is_remote(entry):
+        memory_path = RESULTS / f"{slug}.memory.txt"
+        memory_path.write_text("resident_mb: not applicable\n")
+    else:
+        resident = server_resident()
+        if resident is None:
+            print("MLX server is not listening. Start it, then run this again.", file=sys.stderr)
+            return 1
+        memory_path = write_memory(slug, resident)
     print(f"memory {memory_path.relative_to(ROOT)}")
     tasks = sorted(path for path in TASKS.iterdir() if path.is_dir())
     failed = 0

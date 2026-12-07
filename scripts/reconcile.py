@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, sys, time, urllib.request
+import json, os, sys, time, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -30,16 +30,30 @@ PROMPT = open(os.path.join(ROOT, "prompts/reconcile.txt")).read().strip()
 
 def reconcile(bank, app):
     content = f"{PROMPT}\n\nBank: {json.dumps(bank)}\nApp: {json.dumps(app)}"
+    model = os.environ.get("MLX_MODEL", MODEL)
+    url = os.environ.get("MLX_URL", URL)
+    max_tokens = int(os.environ.get("MLX_MAX_TOKENS", str(MAX_TOKENS)))
     body = json.dumps({
-        "model": MODEL,
+        "model": model,
         "messages": [{"role": "user", "content": content}],
-        "max_tokens": MAX_TOKENS,
+        "max_tokens": max_tokens,
         "temperature": 0.0
     }).encode()
-    req = urllib.request.Request(URL, data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req) as r:
-        resp = json.load(r)
-    return resp["choices"][0]["message"]["content"]
+    headers = {"Content-Type": "application/json"}
+    token = os.environ.get("MLX_API_KEY")
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    req = urllib.request.Request(url, data=body, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as response:
+            resp = json.load(response)
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:500]
+        raise RuntimeError(f"HTTP {exc.code}: {detail}") from None
+    reply = resp["choices"][0]["message"].get("content")
+    if not isinstance(reply, str):
+        raise RuntimeError("model returned no content")
+    return reply
 
 if __name__ == "__main__":
     bank = json.load(open(sys.argv[1]))

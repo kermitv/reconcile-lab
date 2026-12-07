@@ -3,8 +3,21 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 
-# Environment variables win over mlx.env. Values are KEY=value, with optional quotes.
-if [ -f mlx.env ]; then
+# ./start-mlx.sh uses mlx.env. ./start-mlx.sh qwen4 uses mlx.qwen4.env.
+# Environment variables win over the selected file.
+ENV_FILE="mlx.env"
+if [ $# -gt 1 ]; then
+  echo "usage: ./start-mlx.sh [qwen4]" >&2
+  exit 2
+fi
+if [ "${1:-}" = "qwen4" ]; then
+  ENV_FILE="mlx.qwen4.env"
+elif [ -n "${1:-}" ]; then
+  echo "usage: ./start-mlx.sh [qwen4]" >&2
+  exit 2
+fi
+
+if [ -f "$ENV_FILE" ]; then
   while IFS= read -r line || [ -n "$line" ]; do
     line="${line#"${line%%[![:space:]]*}"}"
     case "$line" in
@@ -25,7 +38,10 @@ if [ -f mlx.env ]; then
       \~/*) value="$HOME/${value#\~/}" ;;
     esac
     export "$key=$value"
-  done < mlx.env
+  done < "$ENV_FILE"
+elif [ "$ENV_FILE" != "mlx.env" ]; then
+  echo "No $ENV_FILE. Run ./scripts/setup-qwen4.sh first." >&2
+  exit 1
 fi
 
 if [ -z "${VIRTUAL_ENV:-}" ]; then

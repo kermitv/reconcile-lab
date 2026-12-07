@@ -1,0 +1,5 @@
+slug: qwen35-27b
+task: 02-tip
+seconds: 34.312
+
+ERROR: 'NoneType' object has no attribute 'strip'

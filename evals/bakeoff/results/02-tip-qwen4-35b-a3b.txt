@@ -1,0 +1,26 @@
+slug: qwen4-35b-a3b
+task: 02-tip
+seconds: 6.964
+
+```json
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 0.96,
+    "reason": "Exact amount match (-42.50) on the same date (2026-12-01); 'AMZN Mktp US' corresponds to 'Amazon Marketplace'."
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 0.95,
+    "reason": "Amount differs by 0.01 (within tolerance) on the same date (2026-12-02); 'NETFLIX.COM' matches 'Netflix'."
+  },
+  {
+    "bank_id": "b3",
+    "app_id": null,
+    "confidence": 0.9,
+    "reason": "Date and merchant name align, but the amount differs by 8.40 (-56.40 vs -48.00), far outside the ±0.01 tolerance, so no valid match."
+  }
+]
+```

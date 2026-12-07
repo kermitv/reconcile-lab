@@ -1,0 +1,5 @@
+slug: qwen35-27b
+task: 03-collisions
+seconds: 34.776
+
+ERROR: 'NoneType' object has no attribute 'strip'

@@ -1,0 +1,28 @@
+slug: deepseek-r1-distill-32b
+task: 02-tip
+seconds: 29.874
+
+
+
+```json
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 1.0,
+    "reason": "Exact amount, same date, similar description"
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 1.0,
+    "reason": "Amount within ±0.01, same date, similar description"
+  },
+  {
+    "bank_id": "b3",
+    "app_id": null,
+    "confidence": 0.0,
+    "reason": "Amount difference exceeds ±0.01"
+  }
+]
+```

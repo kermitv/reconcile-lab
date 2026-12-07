@@ -1,0 +1,2 @@
+fail schema: 'NoneType' object has no attribute 'strip'
+fail

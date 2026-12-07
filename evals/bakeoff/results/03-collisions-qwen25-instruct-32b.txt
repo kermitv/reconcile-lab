@@ -1,0 +1,11 @@
+slug: qwen25-instruct-32b
+task: 03-collisions
+seconds: 7.620
+
+[
+    {"bank_id": "b1", "app_id": "a1", "confidence": 1, "reason": "Exact match in amount, date, and similar description."},
+    {"bank_id": "b2", "app_id": "a2", "confidence": 1, "reason": "Exact match in amount, date, and similar description."},
+    {"bank_id": "b3", "app_id": "a3", "confidence": 1, "reason": "Exact match in amount, date, and similar description."},
+    {"bank_id": "b4", "app_id": "a4", "confidence": 1, "reason": "Exact match in amount, date, and similar description."},
+    {"bank_id": "b5", "app_id": null, "confidence": 0, "reason": "No matching app transaction found."}
+]

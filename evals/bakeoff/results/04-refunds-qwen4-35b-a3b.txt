@@ -1,0 +1,18 @@
+slug: qwen4-35b-a3b
+task: 04-refunds
+seconds: 4.848
+
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 0.97,
+    "reason": "Exact amount match (-15.99), same date 2026-12-02, and 'NETFLIX.COM' matches 'Netflix' as the same merchant."
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 0.97,
+    "reason": "Exact amount match (+15.99), same date 2026-12-03, and 'NETFLIX.COM' matches 'Netflix' as the same merchant; a1 was already used for b1."
+  }
+]

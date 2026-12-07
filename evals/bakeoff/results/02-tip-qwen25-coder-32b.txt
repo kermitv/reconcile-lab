@@ -1,0 +1,9 @@
+slug: qwen25-coder-32b
+task: 02-tip
+seconds: 5.090
+
+[
+    {"bank_id": "b1", "app_id": "a1", "confidence": 1, "reason": "Exact amount, exact date, similar description"},
+    {"bank_id": "b2", "app_id": "a2", "confidence": 0.99, "reason": "Amount within ±0.01, exact date, similar description"},
+    {"bank_id": "b3", "app_id": null, "confidence": 0.8, "reason": "Amount not within ±0.01, exact date, similar description"}
+]

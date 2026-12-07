@@ -1,0 +1,22 @@
+slug: deepseek-r1-distill-32b
+task: 04-refunds
+seconds: 30.222
+
+
+
+```json
+[
+  {
+    "bank_id": "b1",
+    "app_id": "a1",
+    "confidence": 0.95,
+    "reason": "Exact amount, same date, similar description"
+  },
+  {
+    "bank_id": "b2",
+    "app_id": "a2",
+    "confidence": 0.95,
+    "reason": "Exact amount, same date, similar description"
+  }
+]
+```

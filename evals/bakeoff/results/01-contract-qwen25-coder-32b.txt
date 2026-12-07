@@ -1,0 +1,9 @@
+slug: qwen25-coder-32b
+task: 01-contract
+seconds: 4.491
+
+[
+    {"bank_id": "b1", "app_id": "a1", "confidence": 1, "reason": "Exact amount, same date, similar description"},
+    {"bank_id": "b2", "app_id": "a2", "confidence": 1, "reason": "Exact amount, same date, similar description"},
+    {"bank_id": "b3", "app_id": null, "confidence": 0, "reason": "No matching app transaction"}
+]

@@ -1,0 +1,5 @@
+slug: qwen35-27b
+task: 04-refunds
+seconds: 33.987
+
+ERROR: 'NoneType' object has no attribute 'strip'
