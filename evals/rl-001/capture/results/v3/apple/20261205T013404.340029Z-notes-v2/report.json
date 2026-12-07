@@ -1,0 +1,402 @@
+{
+  "notes": [
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch",
+        "payment_status": "paid",
+        "status_evidence": "Paid",
+        "payment_method": "cash",
+        "method_evidence": "cash"
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 2000,
+      "gold_paid_spending_cents": 2000,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-A",
+      "split": "original"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch",
+        "payment_status": null,
+        "status_evidence": null,
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-B",
+      "split": "original"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch",
+        "payment_status": "unpaid",
+        "status_evidence": "I still owe $20",
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-C",
+      "split": "original"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1000,
+        "purpose": "lunch",
+        "payment_status": "paid",
+        "status_evidence": "handed over a twenty-dollar bill",
+        "payment_method": "cash",
+        "method_evidence": "handed over a twenty-dollar bill"
+      },
+      "raw_model_errors": {
+        "invented": [
+          "amount_cents=1000"
+        ],
+        "missed": [
+          "amount_cents"
+        ],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 1000,
+      "gold_paid_spending_cents": 2000,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 1000,
+      "id": "RL-001-AH",
+      "split": "heldout"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch bill",
+        "payment_status": null,
+        "status_evidence": null,
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-BH",
+      "split": "heldout"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch bill",
+        "payment_status": "unpaid",
+        "status_evidence": "I have not paid",
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-CH",
+      "split": "heldout"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "bike repair",
+        "payment_status": "paid",
+        "status_evidence": "took $15 in bills",
+        "payment_method": "cash",
+        "method_evidence": "took $15 in bills"
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_status: quote does not support the decision"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 1500,
+      "gold_paid_spending_cents": 1500,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V2-F1",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "Bike repair",
+        "payment_status": null,
+        "status_evidence": null,
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V2-F2",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "bike repair",
+        "payment_status": "unpaid",
+        "status_evidence": "still outstanding",
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V2-F3",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "bike repair",
+        "payment_status": "paid",
+        "status_evidence": "I have cash with me",
+        "payment_method": "cash",
+        "method_evidence": "I have cash with me"
+      },
+      "raw_model_errors": {
+        "invented": [
+          "payment_status=paid",
+          "payment_method=cash"
+        ],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        },
+        "payment_method": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_status: quote does not support the decision",
+          "payment_method: quote does not support the decision"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 1500,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 1500,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V2-F4",
+      "split": "fresh"
+    }
+  ],
+  "fields_correct": 8,
+  "evidence_correct": 8,
+  "needs_review": 2,
+  "false_payment_cents": 1500,
+  "missed_payment_cents": 1000,
+  "note_count": 10
+}

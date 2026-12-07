@@ -1,0 +1,6 @@
+{
+  "amount_cents": 12500,
+  "purpose": "piano tuning",
+  "payment_status": "unpaid",
+  "payment_method": null
+}

@@ -1,0 +1,1 @@
+{"amount_cents": 2500, "purpose": "canvas", "payment_status": "paid", "status_evidence": "passed the clerk twenty-five dollars in notes", "payment_method": "cash", "method_evidence": "twenty-five dollars in notes"}

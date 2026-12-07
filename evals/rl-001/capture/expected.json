@@ -1,0 +1,8 @@
+{
+  "RL-001-A": {"amount_cents": 2000, "purpose": "lunch", "payment_status": "paid", "payment_method": "cash", "paid_spending_cents": 2000},
+  "RL-001-B": {"amount_cents": 2000, "purpose": "lunch", "payment_status": null, "payment_method": null, "paid_spending_cents": 0},
+  "RL-001-C": {"amount_cents": 2000, "purpose": "lunch", "payment_status": "unpaid", "payment_method": null, "paid_spending_cents": 0},
+  "RL-001-AH": {"amount_cents": 2000, "purpose": "lunch", "payment_status": "paid", "payment_method": "cash", "paid_spending_cents": 2000},
+  "RL-001-BH": {"amount_cents": 2000, "purpose": "lunch", "payment_status": null, "payment_method": null, "paid_spending_cents": 0},
+  "RL-001-CH": {"amount_cents": 2000, "purpose": "lunch", "payment_status": "unpaid", "payment_method": null, "paid_spending_cents": 0}
+}

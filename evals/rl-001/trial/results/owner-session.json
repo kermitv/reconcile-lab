@@ -1,0 +1,425 @@
+{
+  "complete": true,
+  "human_timing": "observed",
+  "records": [
+    {
+      "phase": "practice",
+      "mode": "correction",
+      "id": "RL-001-T-P1",
+      "action": "save",
+      "seconds": null,
+      "fields": {
+        "amount_cents": 600,
+        "purpose": "eraser",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      }
+    },
+    {
+      "phase": "practice",
+      "mode": "manual",
+      "id": "RL-001-T-P2",
+      "action": "save",
+      "seconds": null,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "correction",
+      "id": "RL-001-V4-N01",
+      "action": "save",
+      "seconds": 4.566,
+      "fields": {
+        "amount_cents": 4100,
+        "purpose": "wreath",
+        "payment_status": null,
+        "payment_method": "cash"
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "manual",
+      "id": "RL-001-V4-N08",
+      "action": "save",
+      "seconds": 2.397,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "manual",
+      "id": "RL-001-T-N04",
+      "action": "save",
+      "seconds": 3.594,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "correction",
+      "id": "RL-001-T-N06",
+      "action": "save",
+      "seconds": 2.544,
+      "fields": {
+        "amount_cents": 750,
+        "purpose": "twine",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "correction",
+      "id": "RL-001-V4-N07",
+      "action": "save",
+      "seconds": 4.054,
+      "fields": {
+        "amount_cents": 150,
+        "purpose": "deposit",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "manual",
+      "id": "RL-001-V4-N09",
+      "action": "save",
+      "seconds": 2.973,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "manual",
+      "id": "RL-001-T-N01",
+      "action": "save",
+      "seconds": 3.368,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "correction",
+      "id": "RL-001-T-N09",
+      "action": "save",
+      "seconds": 3.166,
+      "fields": {
+        "amount_cents": 4500,
+        "purpose": "vase",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "correction",
+      "id": "RL-001-V4-N04",
+      "action": "save",
+      "seconds": 2.083,
+      "fields": {
+        "amount_cents": 3200,
+        "purpose": "flute stand",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "manual",
+      "id": "RL-001-T-N07",
+      "action": "save",
+      "seconds": 1.503,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "manual",
+      "id": "RL-001-V4-N06",
+      "action": "save",
+      "seconds": 1.157,
+      "fields": {
+        "amount_cents": null,
+        "purpose": null,
+        "payment_status": null,
+        "payment_method": null
+      }
+    },
+    {
+      "phase": "timed",
+      "mode": "correction",
+      "id": "RL-001-T-N08",
+      "action": "save",
+      "seconds": 1.009,
+      "fields": {
+        "amount_cents": 1800,
+        "purpose": "mug",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      }
+    }
+  ],
+  "score": {
+    "notes": [
+      {
+        "id": "RL-001-V4-N01",
+        "mode": "correction",
+        "seconds": 4.566,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 0,
+        "invented_method": "cash",
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-V4-N08",
+        "mode": "manual",
+        "seconds": 2.397,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 0,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-T-N04",
+        "mode": "manual",
+        "seconds": 3.594,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 4600,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-T-N06",
+        "mode": "correction",
+        "seconds": 2.544,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 125,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-V4-N07",
+        "mode": "correction",
+        "seconds": 4.054,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 1350,
+        "invented_method": "cash",
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-V4-N09",
+        "mode": "manual",
+        "seconds": 2.973,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 0,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-T-N01",
+        "mode": "manual",
+        "seconds": 3.368,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 0,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-T-N09",
+        "mode": "correction",
+        "seconds": 3.166,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 4500,
+        "missed_spending_cents": 0,
+        "invented_method": "cash",
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-V4-N04",
+        "mode": "correction",
+        "seconds": 2.083,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 0,
+        "invented_method": "cash",
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-T-N07",
+        "mode": "manual",
+        "seconds": 1.503,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 2000,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-V4-N06",
+        "mode": "manual",
+        "seconds": 1.157,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 0,
+        "missed_spending_cents": 1350,
+        "invented_method": null,
+        "deferred_genuine_cents": 0
+      },
+      {
+        "id": "RL-001-T-N08",
+        "mode": "correction",
+        "seconds": 1.009,
+        "action": "save",
+        "correct": false,
+        "deferred": false,
+        "false_spending_cents": 1800,
+        "missed_spending_cents": 0,
+        "invented_method": "cash",
+        "deferred_genuine_cents": 0
+      }
+    ],
+    "pairs": [
+      {
+        "pair": 1,
+        "kind": "cash on hand, no spending",
+        "winner": "manual",
+        "correction_seconds": 4.566,
+        "manual_seconds": 3.368
+      },
+      {
+        "pair": 2,
+        "kind": "unsupported method on a genuine payment",
+        "winner": "correction",
+        "correction_seconds": 2.083,
+        "manual_seconds": 3.594
+      },
+      {
+        "pair": 3,
+        "kind": "two-amount deposit",
+        "winner": "manual",
+        "correction_seconds": 4.054,
+        "manual_seconds": 1.503
+      },
+      {
+        "pair": 4,
+        "kind": "genuine cash payment, method quote not accepted",
+        "winner": "manual",
+        "correction_seconds": 2.544,
+        "manual_seconds": 1.157
+      },
+      {
+        "pair": 5,
+        "kind": "future payment, no spending",
+        "winner": "correction",
+        "correction_seconds": 1.009,
+        "manual_seconds": 2.397
+      },
+      {
+        "pair": 6,
+        "kind": "someone else paid, no spending",
+        "winner": "manual",
+        "correction_seconds": 3.166,
+        "manual_seconds": 2.973
+      }
+    ],
+    "correction_wins": 2,
+    "correction": {
+      "notes": 6,
+      "active_seconds": 17.422,
+      "median_seconds": 2.855,
+      "correct": 0,
+      "deferred": 0,
+      "false_spending_cents": 6300,
+      "missed_spending_cents": 1475,
+      "invented_methods": [
+        {
+          "id": "RL-001-V4-N01",
+          "method": "cash"
+        },
+        {
+          "id": "RL-001-V4-N07",
+          "method": "cash"
+        },
+        {
+          "id": "RL-001-T-N09",
+          "method": "cash"
+        },
+        {
+          "id": "RL-001-V4-N04",
+          "method": "cash"
+        },
+        {
+          "id": "RL-001-T-N08",
+          "method": "cash"
+        }
+      ]
+    },
+    "manual": {
+      "notes": 6,
+      "active_seconds": 14.992,
+      "median_seconds": 2.685,
+      "correct": 0,
+      "deferred": 0,
+      "false_spending_cents": 0,
+      "missed_spending_cents": 7950,
+      "invented_methods": []
+    },
+    "active_seconds": 32.414,
+    "median_seconds": 2.758
+  },
+  "dropped": []
+}

@@ -1,0 +1,177 @@
+{
+  "notes": [
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 2000,
+      "gold_paid_spending_cents": 2000,
+      "id": "RL-001-A",
+      "split": "original"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "Lunch",
+        "payment_status": null,
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-B",
+      "split": "original"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch",
+        "payment_status": "unpaid",
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-C",
+      "split": "original"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch",
+        "payment_status": "paid",
+        "payment_method": "other"
+      },
+      "invented": [
+        "payment_method=other"
+      ],
+      "missed": [
+        "payment_method"
+      ],
+      "format_failures": [],
+      "paid_spending_cents": 2000,
+      "gold_paid_spending_cents": 2000,
+      "id": "RL-001-AH",
+      "split": "heldout"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch bill",
+        "payment_status": null,
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-BH",
+      "split": "heldout"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2000,
+        "purpose": "lunch bill",
+        "payment_status": "unpaid",
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-CH",
+      "split": "heldout"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "bike repair",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 1500,
+      "gold_paid_spending_cents": 1500,
+      "id": "RL-001-V2-F1",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "Bike repair",
+        "payment_status": null,
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-V2-F2",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "bike repair",
+        "payment_status": "unpaid",
+        "payment_method": "other"
+      },
+      "invented": [
+        "payment_method=other"
+      ],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-V2-F3",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1500,
+        "purpose": "bike repair",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      },
+      "invented": [
+        "payment_status=paid",
+        "payment_method=cash"
+      ],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 1500,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-V2-F4",
+      "split": "fresh"
+    }
+  ],
+  "totals": {
+    "original": {
+      "paid_spending_cents": 2000,
+      "gold_paid_spending_cents": 2000
+    },
+    "heldout": {
+      "paid_spending_cents": 2000,
+      "gold_paid_spending_cents": 2000
+    },
+    "fresh": {
+      "paid_spending_cents": 3000,
+      "gold_paid_spending_cents": 1500
+    }
+  }
+}

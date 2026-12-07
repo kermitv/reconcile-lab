@@ -1,0 +1,1 @@
+{"amount_cents": 1800, "purpose": "mug", "payment_status": "paid", "status_evidence": "I’ll pay", "payment_method": "cash", "method_evidence": "cash"}

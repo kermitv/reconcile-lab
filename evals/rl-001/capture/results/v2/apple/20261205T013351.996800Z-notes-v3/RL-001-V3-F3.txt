@@ -1,0 +1,6 @@
+{
+  "amount_cents": 7000,
+  "purpose": "alterations",
+  "payment_status": null,
+  "payment_method": null
+}

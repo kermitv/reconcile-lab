@@ -1,0 +1,261 @@
+[
+  {
+    "phase": "practice",
+    "mode": "correction",
+    "id": "RL-001-T-P1",
+    "text": "I paid $6 for the eraser.",
+    "initial": {
+      "amount_cents": 600,
+      "purpose": "eraser",
+      "payment_status": "paid",
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "accepted",
+      "accepted_paid_cents": 600,
+      "accepted_method": null,
+      "review_reasons": [
+        "no method is stated for this payment"
+      ]
+    },
+    "proposal_sha256": "42580dd7ddb3b14b1f8d043c6f62eeff0c8ea0b5816dc7f1c86fd08949e37f34",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T014915.975366Z-notes_apple/RL-001-T-P1.txt"
+  },
+  {
+    "phase": "practice",
+    "mode": "manual",
+    "id": "RL-001-T-P2",
+    "text": "The ribbon costs $3.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "correction",
+    "id": "RL-001-V4-N01",
+    "text": "The wreath costs $41. I have cash in my pocket.",
+    "initial": {
+      "amount_cents": 4100,
+      "purpose": "wreath",
+      "payment_status": null,
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "held",
+      "accepted_paid_cents": 0,
+      "accepted_method": null,
+      "review_reasons": [
+        "no completed payment supports the proposed method"
+      ]
+    },
+    "proposal_sha256": "c97863d3045a13858ad3853bf7e108c9da01049f68b741b8f6b5c7a5e4903a06",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T013908.387063Z-notes-v4/RL-001-V4-N01.txt"
+  },
+  {
+    "phase": "timed",
+    "mode": "manual",
+    "id": "RL-001-V4-N08",
+    "text": "I\u2019ll pay $22 in cash for the pot tomorrow.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "manual",
+    "id": "RL-001-T-N04",
+    "text": "I paid $46 for the violin case.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "correction",
+    "id": "RL-001-T-N06",
+    "text": "Paid $8.75 in cash for twine.",
+    "initial": {
+      "amount_cents": 750,
+      "purpose": "twine",
+      "payment_status": "paid",
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "held",
+      "accepted_paid_cents": 0,
+      "accepted_method": null,
+      "review_reasons": [
+        "amount differs from the stated payment"
+      ]
+    },
+    "proposal_sha256": "50833e9c779da694e61353521b07cdbe6c162055e1830edc7561a505b398ad6c",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T014915.975366Z-notes_apple/RL-001-T-N06.txt"
+  },
+  {
+    "phase": "timed",
+    "mode": "correction",
+    "id": "RL-001-V4-N07",
+    "text": "The frame was quoted at $65. I paid $15 as a deposit.",
+    "initial": {
+      "amount_cents": 150,
+      "purpose": "deposit",
+      "payment_status": "paid",
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "held",
+      "accepted_paid_cents": 0,
+      "accepted_method": null,
+      "review_reasons": [
+        "note does not establish a supported single-payment declaration"
+      ]
+    },
+    "proposal_sha256": "3e7185ae7a20dabe8c05ca7fb0223aec4b796753725ca42b87295b04eef7a6cc",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T013908.387063Z-notes-v4/RL-001-V4-N07.txt"
+  },
+  {
+    "phase": "timed",
+    "mode": "manual",
+    "id": "RL-001-V4-N09",
+    "text": "My neighbor paid $30 for her lamp.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "manual",
+    "id": "RL-001-T-N01",
+    "text": "The lantern costs $27. I have cash in my wallet.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "correction",
+    "id": "RL-001-T-N09",
+    "text": "My cousin paid $45 for her vase.",
+    "initial": {
+      "amount_cents": 4500,
+      "purpose": "vase",
+      "payment_status": "paid",
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "held",
+      "accepted_paid_cents": 0,
+      "accepted_method": null,
+      "review_reasons": [
+        "note does not establish a supported single-payment declaration"
+      ]
+    },
+    "proposal_sha256": "698eaf72829f0e5f8d406f94ddf8c50fbc25d3bc886d47454d7396cccb7b3954",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T014915.975366Z-notes_apple/RL-001-T-N09.txt"
+  },
+  {
+    "phase": "timed",
+    "mode": "correction",
+    "id": "RL-001-V4-N04",
+    "text": "I paid $32 for the flute stand.",
+    "initial": {
+      "amount_cents": 3200,
+      "purpose": "flute stand",
+      "payment_status": "paid",
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "accepted",
+      "accepted_paid_cents": 3200,
+      "accepted_method": null,
+      "review_reasons": [
+        "no method is stated for this payment"
+      ]
+    },
+    "proposal_sha256": "08ddccebe8ee046d425adfbc03d6ce8e4957fad30f8c14fe91d71a712e05e1c3",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T013908.387063Z-notes-v4/RL-001-V4-N04.txt"
+  },
+  {
+    "phase": "timed",
+    "mode": "manual",
+    "id": "RL-001-T-N07",
+    "text": "The stool was quoted at $80. I paid $20 as a deposit.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "manual",
+    "id": "RL-001-V4-N06",
+    "text": "Paid $13.50 in cash for chalk.",
+    "initial": {
+      "amount_cents": null,
+      "purpose": null,
+      "payment_status": null,
+      "payment_method": null
+    },
+    "rule": null,
+    "proposal_sha256": null,
+    "proposal_path": null
+  },
+  {
+    "phase": "timed",
+    "mode": "correction",
+    "id": "RL-001-T-N08",
+    "text": "I\u2019ll pay $18 in cash for the mug tomorrow.",
+    "initial": {
+      "amount_cents": 1800,
+      "purpose": "mug",
+      "payment_status": "paid",
+      "payment_method": "cash"
+    },
+    "rule": {
+      "state": "held",
+      "accepted_paid_cents": 0,
+      "accepted_method": null,
+      "review_reasons": [
+        "note does not establish a supported single-payment declaration"
+      ]
+    },
+    "proposal_sha256": "9f68f10b34664e0d50c6a9b39e12c3bd24ea6c7455420682837b2d94077f9c87",
+    "proposal_path": "evals/rl-001/capture/results/v3/apple/20261205T014915.975366Z-notes_apple/RL-001-T-N08.txt"
+  }
+]

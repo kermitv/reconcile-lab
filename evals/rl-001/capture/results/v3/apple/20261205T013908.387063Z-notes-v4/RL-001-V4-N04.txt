@@ -1,0 +1,1 @@
+{"amount_cents": 3200, "purpose": "flute stand", "payment_status": "paid", "status_evidence": "I paid", "payment_method": "cash", "method_evidence": "I paid"}

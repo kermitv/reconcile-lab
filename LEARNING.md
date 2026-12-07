@@ -89,3 +89,7 @@ Copy `prompts/reconcile.txt` into the main finance app only when all of these ho
 - The rule you changed is one you want in production. A wider date or amount window that only exists to pass a lab file stays in this repo.
 
 Promote the prompt text only. Leave the lab data and `results/` here.
+
+## RL-001
+
+How much useful financial review work can be done offline on the device at hand. The capture run, the later experiments, and the Apple on-device slices are in [evals/rl-001/PLAN.md](evals/rl-001/PLAN.md).

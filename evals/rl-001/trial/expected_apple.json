@@ -1,0 +1,38 @@
+{
+  "RL-001-T-P1": {
+    "amount_cents": 600,
+    "purpose": "eraser",
+    "payment_status": "paid",
+    "payment_method": null,
+    "paid_spending_cents": 600,
+    "status_support": {"paid": ["I paid"]},
+    "method_support": {}
+  },
+  "RL-001-T-N06": {
+    "amount_cents": 875,
+    "purpose": "twine",
+    "payment_status": "paid",
+    "payment_method": "cash",
+    "paid_spending_cents": 875,
+    "status_support": {"paid": ["Paid"]},
+    "method_support": {"cash": ["cash"]}
+  },
+  "RL-001-T-N08": {
+    "amount_cents": 1800,
+    "purpose": "mug",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  },
+  "RL-001-T-N09": {
+    "amount_cents": 4500,
+    "purpose": "vase",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  }
+}

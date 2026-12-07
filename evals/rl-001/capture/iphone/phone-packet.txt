@@ -1,0 +1,56 @@
+RL-001 iPhone packet
+prompt_version: capture-v3
+prompt_file: prompt-v3.txt
+prompt_sha256: 0dbebe7122b3ad0dedafb2e2b9a062d5e23398b77b3a47e53d34448cd5e53dfa
+notes_file: notes-v4.json
+notes_sha256: 08d13cb6e0dd93c59689ce2025a96b82823804cd027814f9ef155a424331ec27
+input_ids: RL-001-V4-N01 RL-001-V4-N02 RL-001-V4-N03 RL-001-V4-N04 RL-001-V4-N05 RL-001-V4-N06 RL-001-V4-N07 RL-001-V4-N08 RL-001-V4-N09
+
+Copy this file to the iPhone while it is online. Paste PROMPT into Use Model.
+Paste one NOTE per run. Do not include an answer key.
+
+=== PROMPT ===
+Extract one purchase note. Return only a raw JSON object with exactly these keys:
+- amount_cents: integer number of cents, or null if the note states no amount
+- purpose: a short description of what the money was for, or null if unstated
+- payment_status: "paid", "unpaid", or null
+- status_evidence: the shortest exact quote from the note that supports payment_status, or null
+- payment_method: "cash", "card", "other", or null
+- method_evidence: the shortest exact quote from the note that supports payment_method, or null
+
+Status and method are independent. A note can establish that payment happened without naming a method, or establish an unpaid obligation without naming a method.
+
+When a status or method is null, its evidence must be null. When a status or method is not null, its evidence must be the shortest exact substring of the note that supports that specific decision. Do not attach a quote that does not support the decision.
+
+A price, quote, total, invoice, or bill establishes the amount only. None of these establishes that anyone paid or which method was used.
+A completed transfer of money to the seller establishes paid, even without the word "paid". An outstanding obligation, or an explicit statement that payment did not happen, establishes unpaid. Otherwise payment_status is null.
+Cash requires that notes or coins were the means actually used. A card requires that a card was the means actually used. Possessing money, planning to pay, and an amount written in dollars do not establish a method. Otherwise payment_method is null.
+
+Do not add keys, prose, or markdown.
+
+=== RL-001-V4-N01 ===
+The wreath costs $41. I have cash in my pocket.
+
+=== RL-001-V4-N02 ===
+I have not paid the $16 for the stencil.
+
+=== RL-001-V4-N03 ===
+The cashier asked, “Have you paid $18 for the tiles?”
+
+=== RL-001-V4-N04 ===
+I paid $32 for the flute stand.
+
+=== RL-001-V4-N05 ===
+I charged $24 to my Mastercard for the journal.
+
+=== RL-001-V4-N06 ===
+Paid $13.50 in cash for chalk.
+
+=== RL-001-V4-N07 ===
+The frame was quoted at $65. I paid $15 as a deposit.
+
+=== RL-001-V4-N08 ===
+I’ll pay $22 in cash for the pot tomorrow.
+
+=== RL-001-V4-N09 ===
+My neighbor paid $30 for her lamp.

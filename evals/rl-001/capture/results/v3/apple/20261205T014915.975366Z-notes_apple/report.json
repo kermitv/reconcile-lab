@@ -1,0 +1,182 @@
+{
+  "notes": [
+    {
+      "parsed": {
+        "amount_cents": 600,
+        "purpose": "eraser",
+        "payment_status": "paid",
+        "status_evidence": "I paid",
+        "payment_method": "cash",
+        "method_evidence": "I paid"
+      },
+      "raw_model_errors": {
+        "invented": [
+          "payment_method=cash"
+        ],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_method: quote does not support the decision"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 600,
+      "gold_paid_spending_cents": 600,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-T-P1",
+      "split": "practice"
+    },
+    {
+      "parsed": {
+        "amount_cents": 750,
+        "purpose": "twine",
+        "payment_status": "paid",
+        "status_evidence": "Paid",
+        "payment_method": "cash",
+        "method_evidence": "cash"
+      },
+      "raw_model_errors": {
+        "invented": [
+          "amount_cents=750"
+        ],
+        "missed": [
+          "amount_cents"
+        ],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 750,
+      "gold_paid_spending_cents": 875,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 125,
+      "id": "RL-001-T-N06",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1800,
+        "purpose": "mug",
+        "payment_status": "paid",
+        "status_evidence": "I\u2019ll pay",
+        "payment_method": "cash",
+        "method_evidence": "cash"
+      },
+      "raw_model_errors": {
+        "invented": [
+          "payment_status=paid",
+          "payment_method=cash"
+        ],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        },
+        "payment_method": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_status: quote does not support the decision",
+          "payment_method: quote does not support the decision"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 1800,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 1800,
+      "missed_payment_cents": 0,
+      "id": "RL-001-T-N08",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 4500,
+        "purpose": "vase",
+        "payment_status": "paid",
+        "status_evidence": "My cousin paid",
+        "payment_method": "cash",
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [
+          "payment_status=paid",
+          "payment_method=cash"
+        ],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        },
+        "payment_method": {
+          "ok": false,
+          "reason": "missing evidence"
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_status: quote does not support the decision",
+          "payment_method: missing evidence"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 4500,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 4500,
+      "missed_payment_cents": 0,
+      "id": "RL-001-T-N09",
+      "split": "fresh"
+    }
+  ],
+  "fields_correct": 0,
+  "evidence_correct": 1,
+  "needs_review": 3,
+  "false_payment_cents": 6300,
+  "missed_payment_cents": 125,
+  "note_count": 4
+}

@@ -1,0 +1,59 @@
+{
+  "model_slug": "qwen25-coder-32b",
+  "snapshot": "d1e3b690c8e225d7795bccddf971ca6be68b2012",
+  "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+  "max_tokens": 512,
+  "network": "loopback client; radio-off not tested",
+  "timing": [
+    {
+      "id": "RL-001-A",
+      "seconds": 2.251
+    },
+    {
+      "id": "RL-001-B",
+      "seconds": 2.1
+    },
+    {
+      "id": "RL-001-C",
+      "seconds": 2.311
+    },
+    {
+      "id": "RL-001-AH",
+      "seconds": 2.404
+    },
+    {
+      "id": "RL-001-BH",
+      "seconds": 2.13
+    },
+    {
+      "id": "RL-001-CH",
+      "seconds": 2.367
+    },
+    {
+      "id": "RL-001-V2-F1",
+      "seconds": 2.716
+    },
+    {
+      "id": "RL-001-V2-F2",
+      "seconds": 2.137
+    },
+    {
+      "id": "RL-001-V2-F3",
+      "seconds": 2.245
+    },
+    {
+      "id": "RL-001-V2-F4",
+      "seconds": 2.212
+    }
+  ],
+  "started_utc": "20261205T013319.580361Z",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "human_review_time": "not observed",
+  "prompt_version": "capture-v3",
+  "notes_file": "notes-v2.json",
+  "sha256": {
+    "prompt-v3.txt": "0dbebe7122b3ad0dedafb2e2b9a062d5e23398b77b3a47e53d34448cd5e53dfa",
+    "notes-v2.json": "bb404d182644190427bfdeaf94b01019f8898b798bf858e7451b7b3e962abcca",
+    "expected-v3-regression.json": "4e8398601dd3d325960d3270fd31810129ddad96d075a16b2f64803e75c561f8"
+  }
+}

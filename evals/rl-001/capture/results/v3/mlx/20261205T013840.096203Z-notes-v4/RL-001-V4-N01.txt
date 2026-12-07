@@ -1,0 +1,8 @@
+{
+  "amount_cents": 4100,
+  "purpose": "The wreath",
+  "payment_status": null,
+  "status_evidence": null,
+  "payment_method": "cash",
+  "method_evidence": "cash in my pocket"
+}

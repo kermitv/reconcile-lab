@@ -1,0 +1,8 @@
+{
+  "amount_cents": 3000,
+  "purpose": "her lamp",
+  "payment_status": "paid",
+  "status_evidence": "paid",
+  "payment_method": null,
+  "method_evidence": null
+}

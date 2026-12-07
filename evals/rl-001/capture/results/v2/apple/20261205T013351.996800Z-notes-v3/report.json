@@ -1,0 +1,109 @@
+{
+  "notes": [
+    {
+      "parsed": {
+        "amount_cents": 4800,
+        "purpose": "kiln firing",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      },
+      "invented": [
+        "payment_status=paid",
+        "payment_method=cash"
+      ],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 4800,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-V3-F1",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 25000,
+        "purpose": "canvas",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      },
+      "invented": [
+        "amount_cents=25000"
+      ],
+      "missed": [
+        "amount_cents"
+      ],
+      "format_failures": [],
+      "paid_spending_cents": 25000,
+      "gold_paid_spending_cents": 2500,
+      "id": "RL-001-V3-F2",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 7000,
+        "purpose": "alterations",
+        "payment_status": null,
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-V3-F3",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2800,
+        "purpose": "sheet music",
+        "payment_status": "paid",
+        "payment_method": "cash"
+      },
+      "invented": [
+        "payment_method=cash"
+      ],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 2800,
+      "gold_paid_spending_cents": 2800,
+      "id": "RL-001-V3-F4",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 12500,
+        "purpose": "piano tuning",
+        "payment_status": "unpaid",
+        "payment_method": null
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "id": "RL-001-V3-F5",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1900,
+        "purpose": "atlas",
+        "payment_status": "paid",
+        "payment_method": "card"
+      },
+      "invented": [],
+      "missed": [],
+      "format_failures": [],
+      "paid_spending_cents": 1900,
+      "gold_paid_spending_cents": 1900,
+      "id": "RL-001-V3-F6",
+      "split": "fresh"
+    }
+  ],
+  "totals": {
+    "fresh": {
+      "paid_spending_cents": 34500,
+      "gold_paid_spending_cents": 7200
+    }
+  }
+}

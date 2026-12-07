@@ -1,0 +1,22 @@
+[
+  {
+    "id": "RL-001-T-P1",
+    "split": "practice",
+    "text": "I paid $6 for the eraser."
+  },
+  {
+    "id": "RL-001-T-N06",
+    "split": "fresh",
+    "text": "Paid $8.75 in cash for twine."
+  },
+  {
+    "id": "RL-001-T-N08",
+    "split": "fresh",
+    "text": "I’ll pay $18 in cash for the mug tomorrow."
+  },
+  {
+    "id": "RL-001-T-N09",
+    "split": "fresh",
+    "text": "My cousin paid $45 for her vase."
+  }
+]

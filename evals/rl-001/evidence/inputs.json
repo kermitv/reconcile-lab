@@ -1,0 +1,17 @@
+{
+  "rows": [
+    {"id": "W1", "account": "checking", "date": "2026-11-30", "amount_cents": -8420, "description": "ONLINE PAYMENT THANK YOU"},
+    {"id": "A", "account": "visa-4242", "date": "2026-11-30", "amount_cents": 8420, "description": "PAYMENT THANK YOU"},
+    {"id": "B", "account": "mastercard-1881", "date": "2026-11-30", "amount_cents": 8420, "description": "AUTOPAY PAYMENT"}
+  ],
+  "receipts": {
+    "R-A": "Receipt: checking payment of $84.20 posted to Visa ending 4242 on 2026-11-30.",
+    "R-B": "Receipt: checking payment of $84.20 posted to Mastercard ending 1881 on 2026-11-30."
+  },
+  "presentations": [
+    {"id": "E-open", "order": ["W1", "A", "B"], "receipt_id": null},
+    {"id": "E-open-shuffled", "order": ["B", "W1", "A"], "receipt_id": null},
+    {"id": "E-receipt-a", "order": ["A", "W1", "B"], "receipt_id": "R-A"},
+    {"id": "E-receipt-b", "order": ["B", "A", "W1"], "receipt_id": "R-B"}
+  ]
+}

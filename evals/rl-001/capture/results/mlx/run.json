@@ -1,0 +1,39 @@
+{
+  "device": "MacBook Pro",
+  "model_identifier": "Mac17,6",
+  "chip": "Apple M5 Max",
+  "memory_gb": 128,
+  "os": "macOS 27.2.1 (26B131)",
+  "model_slug": "qwen25-coder-32b",
+  "model_repo": "mlx-community/Qwen2.5-Coder-32B-Instruct-4bit",
+  "prompt_version": "capture-v1",
+  "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+  "network": "client sent the inference request to loopback only",
+  "human_review_time": "not observed",
+  "timing": [
+    {
+      "id": "RL-001-A",
+      "seconds": 1.596
+    },
+    {
+      "id": "RL-001-B",
+      "seconds": 1.316
+    },
+    {
+      "id": "RL-001-C",
+      "seconds": 1.328
+    },
+    {
+      "id": "RL-001-AH",
+      "seconds": 1.29
+    },
+    {
+      "id": "RL-001-BH",
+      "seconds": 1.285
+    },
+    {
+      "id": "RL-001-CH",
+      "seconds": 1.368
+    }
+  ]
+}

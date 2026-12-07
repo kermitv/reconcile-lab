@@ -1,0 +1,1 @@
+{"amount_cents": 4500, "purpose": "vase", "payment_status": "paid", "status_evidence": "My cousin paid", "payment_method": "cash", "method_evidence": null}

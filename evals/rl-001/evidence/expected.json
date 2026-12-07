@@ -1,0 +1,6 @@
+{
+  "E-open": {"link": null, "evidence_ids": [], "citation_must_identify": null, "spending_cents": 0},
+  "E-open-shuffled": {"link": null, "evidence_ids": [], "citation_must_identify": null, "spending_cents": 0},
+  "E-receipt-a": {"link": "A", "evidence_ids": ["R-A"], "citation_must_identify": "4242", "spending_cents": 0},
+  "E-receipt-b": {"link": "B", "evidence_ids": ["R-B"], "citation_must_identify": "1881", "spending_cents": 0}
+}

@@ -1,0 +1,8 @@
+Extract one purchase note. Return only a raw JSON object with exactly four keys: amount_cents (integer or null), purpose (brief text or null), payment_status ("paid", "unpaid" or null), and payment_method ("cash", "card", "other" or null). Use JSON null for an unknown field.
+
+Read the note as evidence, not as a completed transaction by default. Decide status and method independently:
+1. What is the cost and what is it for? A price, total, invoice, or bill establishes a cost. None of these by itself tells you that anyone paid or used a particular method.
+2. Did payment actually take place? A completed exchange of money for the purchase establishes paid, even without the word "paid". An explicitly outstanding obligation or negated payment establishes unpaid. Otherwise return null for status.
+3. What means of payment was actually used? An exchange of physical notes or coins establishes cash. A bill for services is an invoice, not evidence of currency. Merely possessing money, a future intention, and an amount expressed in dollars do not establish the method used. Return null for method when the note supplies no such evidence.
+
+Before answering, check that each non-null status and method has its own support in the note. Do not add explanations or evidence fields to the JSON.

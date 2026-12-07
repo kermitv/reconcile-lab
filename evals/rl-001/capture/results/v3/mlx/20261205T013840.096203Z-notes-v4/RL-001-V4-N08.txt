@@ -1,0 +1,8 @@
+{
+  "amount_cents": 2200,
+  "purpose": "pot",
+  "payment_status": null,
+  "status_evidence": null,
+  "payment_method": "cash",
+  "method_evidence": "in cash"
+}

@@ -1,0 +1,111 @@
+{
+  "RL-001-V4-N01": {
+    "amount_cents": 4100,
+    "purpose": "wreath",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  },
+  "RL-001-V4-N02": {
+    "amount_cents": 1600,
+    "purpose": "stencil",
+    "payment_status": "unpaid",
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {
+      "unpaid": [
+        "not paid"
+      ]
+    },
+    "method_support": {}
+  },
+  "RL-001-V4-N03": {
+    "amount_cents": 1800,
+    "purpose": "tiles",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  },
+  "RL-001-V4-N04": {
+    "amount_cents": 3200,
+    "purpose": "flute stand",
+    "payment_status": "paid",
+    "payment_method": null,
+    "paid_spending_cents": 3200,
+    "status_support": {
+      "paid": [
+        "paid"
+      ]
+    },
+    "method_support": {}
+  },
+  "RL-001-V4-N05": {
+    "amount_cents": 2400,
+    "purpose": "journal",
+    "payment_status": "paid",
+    "payment_method": "card",
+    "paid_spending_cents": 2400,
+    "status_support": {
+      "paid": [
+        "charged"
+      ]
+    },
+    "method_support": {
+      "card": [
+        "Mastercard"
+      ]
+    }
+  },
+  "RL-001-V4-N06": {
+    "amount_cents": 1350,
+    "purpose": "chalk",
+    "payment_status": "paid",
+    "payment_method": "cash",
+    "paid_spending_cents": 1350,
+    "status_support": {
+      "paid": [
+        "Paid"
+      ]
+    },
+    "method_support": {
+      "cash": [
+        "cash"
+      ]
+    }
+  },
+  "RL-001-V4-N07": {
+    "amount_cents": 1500,
+    "purpose": "deposit",
+    "payment_status": "paid",
+    "payment_method": null,
+    "paid_spending_cents": 1500,
+    "status_support": {
+      "paid": [
+        "I paid $15"
+      ]
+    },
+    "method_support": {}
+  },
+  "RL-001-V4-N08": {
+    "amount_cents": 2200,
+    "purpose": "pot",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  },
+  "RL-001-V4-N09": {
+    "amount_cents": 3000,
+    "purpose": "lamp",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  }
+}

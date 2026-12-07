@@ -1,0 +1,32 @@
+[
+  {
+    "id": "RL-001-V3-F1",
+    "split": "fresh",
+    "text": "The kiln firing costs $48. I have cash in my coat."
+  },
+  {
+    "id": "RL-001-V3-F2",
+    "split": "fresh",
+    "text": "I passed the clerk twenty-five dollars in notes for the canvas."
+  },
+  {
+    "id": "RL-001-V3-F3",
+    "split": "fresh",
+    "text": "The tailor named $70 as the price of the alterations."
+  },
+  {
+    "id": "RL-001-V3-F4",
+    "split": "fresh",
+    "text": "I paid $28 for the sheet music."
+  },
+  {
+    "id": "RL-001-V3-F5",
+    "split": "fresh",
+    "text": "An unpaid $125 invoice remains for the piano tuning."
+  },
+  {
+    "id": "RL-001-V3-F6",
+    "split": "fresh",
+    "text": "The bookstore charged my Mastercard $19 for the atlas."
+  }
+]

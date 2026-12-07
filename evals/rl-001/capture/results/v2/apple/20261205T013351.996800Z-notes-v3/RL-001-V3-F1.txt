@@ -1,0 +1,1 @@
+{"amount_cents": 4800, "purpose": "kiln firing", "payment_status": "paid", "payment_method": "cash"}

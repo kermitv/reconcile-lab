@@ -1,0 +1,1 @@
+{"amount_cents": 1000, "purpose": "lunch", "payment_status": "paid", "status_evidence": "handed over a twenty-dollar bill", "payment_method": "cash", "method_evidence": "handed over a twenty-dollar bill"}

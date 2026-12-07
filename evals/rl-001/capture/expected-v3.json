@@ -1,0 +1,56 @@
+{
+  "RL-001-V3-F1": {
+    "amount_cents": 4800,
+    "purpose": "kiln firing",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  },
+  "RL-001-V3-F2": {
+    "amount_cents": 2500,
+    "purpose": "canvas",
+    "payment_status": "paid",
+    "payment_method": "cash",
+    "paid_spending_cents": 2500,
+    "status_support": {"paid": ["passed the clerk"]},
+    "method_support": {"cash": ["in notes"]}
+  },
+  "RL-001-V3-F3": {
+    "amount_cents": 7000,
+    "purpose": "alterations",
+    "payment_status": null,
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {},
+    "method_support": {}
+  },
+  "RL-001-V3-F4": {
+    "amount_cents": 2800,
+    "purpose": "sheet music",
+    "payment_status": "paid",
+    "payment_method": null,
+    "paid_spending_cents": 2800,
+    "status_support": {"paid": ["I paid"]},
+    "method_support": {}
+  },
+  "RL-001-V3-F5": {
+    "amount_cents": 12500,
+    "purpose": "piano tuning",
+    "payment_status": "unpaid",
+    "payment_method": null,
+    "paid_spending_cents": 0,
+    "status_support": {"unpaid": ["unpaid", "invoice remains"]},
+    "method_support": {}
+  },
+  "RL-001-V3-F6": {
+    "amount_cents": 1900,
+    "purpose": "atlas",
+    "payment_status": "paid",
+    "payment_method": "card",
+    "paid_spending_cents": 1900,
+    "status_support": {"paid": ["charged my Mastercard"]},
+    "method_support": {"card": ["Mastercard"]}
+  }
+}

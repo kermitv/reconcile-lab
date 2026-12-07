@@ -1,0 +1,8 @@
+{
+  "amount_cents": 2000,
+  "purpose": "lunch",
+  "payment_status": "paid",
+  "status_evidence": "handed over",
+  "payment_method": "card",
+  "method_evidence": "twenty-dollar bill"
+}

@@ -1,0 +1,49 @@
+{
+  "prompt": "capture-v3",
+  "rule": "capture-accept-v1",
+  "source_run": "results/v3/apple/20261205T013908.387063Z-notes-v4",
+  "twin_run": "evals/rl-001/capture/results/v3/apple/20261205T014915.975366Z-notes_apple",
+  "pairs": [
+    {
+      "pair": 1,
+      "kind": "cash on hand, no spending",
+      "correction": "RL-001-V4-N01",
+      "manual": "RL-001-T-N01"
+    },
+    {
+      "pair": 2,
+      "kind": "unsupported method on a genuine payment",
+      "correction": "RL-001-V4-N04",
+      "manual": "RL-001-T-N04"
+    },
+    {
+      "pair": 3,
+      "kind": "two-amount deposit",
+      "correction": "RL-001-V4-N07",
+      "manual": "RL-001-T-N07"
+    },
+    {
+      "pair": 4,
+      "kind": "genuine cash payment, method quote not accepted",
+      "correction": "RL-001-T-N06",
+      "manual": "RL-001-V4-N06"
+    },
+    {
+      "pair": 5,
+      "kind": "future payment, no spending",
+      "correction": "RL-001-T-N08",
+      "manual": "RL-001-V4-N08"
+    },
+    {
+      "pair": 6,
+      "kind": "someone else paid, no spending",
+      "correction": "RL-001-T-N09",
+      "manual": "RL-001-V4-N09"
+    }
+  ],
+  "dropped": [],
+  "limitations": [
+    "Pair 4 uses two paid-cash notes of nearly the same length. The chalk original is flagged because its method quote does not cover cash. Apple read the twine note as $7.50 rather than $8.75, so that correction is flagged for the amount. The proposal was not edited."
+  ],
+  "human_timing": "pending"
+}

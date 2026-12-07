@@ -1,0 +1,22 @@
+[
+  {
+    "id": "RL-001-T-P2",
+    "split": "practice",
+    "text": "The ribbon costs $3."
+  },
+  {
+    "id": "RL-001-T-N01",
+    "split": "fresh",
+    "text": "The lantern costs $27. I have cash in my wallet."
+  },
+  {
+    "id": "RL-001-T-N04",
+    "split": "fresh",
+    "text": "I paid $46 for the violin case."
+  },
+  {
+    "id": "RL-001-T-N07",
+    "split": "fresh",
+    "text": "The stool was quoted at $80. I paid $20 as a deposit."
+  }
+]

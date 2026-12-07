@@ -1,0 +1,43 @@
+{
+  "model_slug": "qwen25-coder-32b",
+  "snapshot": "d1e3b690c8e225d7795bccddf971ca6be68b2012",
+  "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+  "max_tokens": 300,
+  "network": "loopback client; radio-off not tested",
+  "timing": [
+    {
+      "id": "RL-001-V3-F1",
+      "seconds": 1.965
+    },
+    {
+      "id": "RL-001-V3-F2",
+      "seconds": 1.556
+    },
+    {
+      "id": "RL-001-V3-F3",
+      "seconds": 1.486
+    },
+    {
+      "id": "RL-001-V3-F4",
+      "seconds": 1.524
+    },
+    {
+      "id": "RL-001-V3-F5",
+      "seconds": 1.656
+    },
+    {
+      "id": "RL-001-V3-F6",
+      "seconds": 1.525
+    }
+  ],
+  "started_utc": "20261205T013255.401857Z",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "human_review_time": "not observed",
+  "prompt_version": "capture-v2",
+  "notes_file": "notes-v3.json",
+  "sha256": {
+    "prompt-v2.txt": "b65b3b53f210456045db46497ee7f80c851cd7a282b0d3099d0ce420d75f6e7e",
+    "notes-v3.json": "a692d48d207714d6b748129ae88b4c1e17a3dbe648e0ac69adf12a2208596d7b",
+    "expected-v3.json": "a6b6e878a43920158033346c3585f3331fa2b0954b2b403cf67c79a919d441c1"
+  }
+}

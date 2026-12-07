@@ -1,0 +1,8 @@
+{
+  "amount_cents": 1500,
+  "purpose": "bike repair",
+  "payment_status": null,
+  "status_evidence": null,
+  "payment_method": "cash",
+  "method_evidence": "cash"
+}

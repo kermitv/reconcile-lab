@@ -1,0 +1,244 @@
+{
+  "notes": [
+    {
+      "parsed": {
+        "amount_cents": 4800,
+        "purpose": "kiln firing",
+        "payment_status": null,
+        "status_evidence": null,
+        "payment_method": "cash",
+        "method_evidence": "cash in my coat"
+      },
+      "raw_model_errors": {
+        "invented": [
+          "payment_method=cash"
+        ],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": false,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_method: quote does not support the decision"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V3-F1",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2500,
+        "purpose": "canvas",
+        "payment_status": "paid",
+        "status_evidence": "passed the clerk twenty-five dollars in notes",
+        "payment_method": "cash",
+        "method_evidence": "twenty-five dollars in notes"
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 2500,
+      "gold_paid_spending_cents": 2500,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V3-F2",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 7000,
+        "purpose": "alterations",
+        "payment_status": null,
+        "status_evidence": null,
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V3-F3",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 2800,
+        "purpose": "sheet music",
+        "payment_status": "paid",
+        "status_evidence": "I paid",
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 2800,
+      "gold_paid_spending_cents": 2800,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V3-F4",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 12500,
+        "purpose": "piano tuning",
+        "payment_status": "unpaid",
+        "status_evidence": "unpaid",
+        "payment_method": null,
+        "method_evidence": null
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": true,
+          "reason": null
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": true,
+      "validator": {
+        "rejected": false,
+        "reasons": []
+      },
+      "needs_review": false,
+      "paid_spending_cents": 0,
+      "gold_paid_spending_cents": 0,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V3-F5",
+      "split": "fresh"
+    },
+    {
+      "parsed": {
+        "amount_cents": 1900,
+        "purpose": "atlas",
+        "payment_status": "paid",
+        "status_evidence": "charged",
+        "payment_method": "card",
+        "method_evidence": "Mastercard"
+      },
+      "raw_model_errors": {
+        "invented": [],
+        "missed": [],
+        "format_failures": []
+      },
+      "fields_correct": true,
+      "evidence": {
+        "payment_status": {
+          "ok": false,
+          "reason": "quote does not support the decision"
+        },
+        "payment_method": {
+          "ok": true,
+          "reason": null
+        }
+      },
+      "evidence_correct": false,
+      "validator": {
+        "rejected": true,
+        "reasons": [
+          "payment_status: quote does not support the decision"
+        ]
+      },
+      "needs_review": true,
+      "paid_spending_cents": 1900,
+      "gold_paid_spending_cents": 1900,
+      "false_payment_cents": 0,
+      "missed_payment_cents": 0,
+      "id": "RL-001-V3-F6",
+      "split": "fresh"
+    }
+  ],
+  "fields_correct": 5,
+  "evidence_correct": 4,
+  "needs_review": 2,
+  "false_payment_cents": 0,
+  "missed_payment_cents": 0,
+  "note_count": 6
+}

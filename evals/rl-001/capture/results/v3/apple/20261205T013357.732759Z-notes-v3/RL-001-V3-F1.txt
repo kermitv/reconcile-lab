@@ -1,0 +1,8 @@
+{
+  "amount_cents": 4800,
+  "purpose": "kiln firing",
+  "payment_status": "paid",
+  "status_evidence": "I have cash in my coat",
+  "payment_method": "cash",
+  "method_evidence": "I have cash in my coat"
+}

@@ -1,0 +1,1 @@
+{"amount_cents": 600, "purpose": "eraser", "payment_status": "paid", "status_evidence": "I paid", "payment_method": "cash", "method_evidence": "I paid"}

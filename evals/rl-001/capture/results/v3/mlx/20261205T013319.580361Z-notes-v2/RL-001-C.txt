@@ -1,0 +1,8 @@
+{
+  "amount_cents": 2000,
+  "purpose": "lunch",
+  "payment_status": "unpaid",
+  "status_evidence": "I still owe",
+  "payment_method": null,
+  "method_evidence": null
+}

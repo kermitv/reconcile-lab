@@ -1,0 +1,15 @@
+{
+  "model": "SystemLanguageModel.default",
+  "timing_log": "runner.txt",
+  "network": "on-device API; radio-off not tested",
+  "started_utc": "20261205T014915.975366Z",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "human_review_time": "not observed",
+  "prompt_version": "capture-v3",
+  "notes_file": "notes_apple.json",
+  "sha256": {
+    "prompt-v3.txt": "0dbebe7122b3ad0dedafb2e2b9a062d5e23398b77b3a47e53d34448cd5e53dfa",
+    "notes_apple.json": "340823a20eeb66dca91999dee3eb481455e2f589d324bfb99be27f485b705724",
+    "expected_apple.json": "c7c76fbfac833fbb52a20db0e5d681ddf76915f984b6e7ceb0604a84b8ad5737"
+  }
+}

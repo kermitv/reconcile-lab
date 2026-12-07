@@ -1,0 +1,17 @@
+Extract one purchase note. Return only a raw JSON object with exactly these keys:
+- amount_cents: integer number of cents, or null if the note states no amount
+- purpose: a short description of what the money was for, or null if unstated
+- payment_status: "paid", "unpaid", or null
+- status_evidence: the shortest exact quote from the note that supports payment_status, or null
+- payment_method: "cash", "card", "other", or null
+- method_evidence: the shortest exact quote from the note that supports payment_method, or null
+
+Status and method are independent. A note can establish that payment happened without naming a method, or establish an unpaid obligation without naming a method.
+
+When a status or method is null, its evidence must be null. When a status or method is not null, its evidence must be the shortest exact substring of the note that supports that specific decision. Do not attach a quote that does not support the decision.
+
+A price, quote, total, invoice, or bill establishes the amount only. None of these establishes that anyone paid or which method was used.
+A completed transfer of money to the seller establishes paid, even without the word "paid". An outstanding obligation, or an explicit statement that payment did not happen, establishes unpaid. Otherwise payment_status is null.
+Cash requires that notes or coins were the means actually used. A card requires that a card was the means actually used. Possessing money, planning to pay, and an amount written in dollars do not establish a method. Otherwise payment_method is null.
+
+Do not add keys, prose, or markdown.

@@ -1,0 +1,1 @@
+{"amount_cents": 3000, "purpose": "lamp", "payment_status": "paid", "status_evidence": "My neighbor paid", "payment_method": "cash", "method_evidence": null}

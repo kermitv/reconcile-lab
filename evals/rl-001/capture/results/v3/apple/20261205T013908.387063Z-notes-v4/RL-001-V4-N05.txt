@@ -1,0 +1,1 @@
+{"amount_cents": 2400, "purpose": "journal", "payment_status": "paid", "status_evidence": "charged", "payment_method": "card", "method_evidence": "Mastercard"}

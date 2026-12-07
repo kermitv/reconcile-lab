@@ -1,0 +1,660 @@
+{
+  "rule": "capture-accept-v1",
+  "rule_sha256": "08b3ef6e4107f62ec4cca8867b1ec7fdf7c04c019e4f03b6c136aa0657d59682",
+  "runs": [
+    {
+      "rule": "capture-accept-v1",
+      "notes_file": "notes-v2.json",
+      "notes_sha256": "bb404d182644190427bfdeaf94b01019f8898b798bf858e7451b7b3e962abcca",
+      "source_run": "results/v3/apple/20261205T013404.340029Z-notes-v2",
+      "rows": [
+        {
+          "id": "RL-001-A",
+          "raw_sha256": "c62dc5dba6b330fa18de0c95eda71844192a1e52701119bebfc849efc3ef6509",
+          "state": "accepted",
+          "accepted_paid_cents": 2000,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 2000,
+          "expected_cents": 2000
+        },
+        {
+          "id": "RL-001-B",
+          "raw_sha256": "5f7ed9120b64d72daa8c885a658999e3e11ba2ae91da8cc538a6a8177cb6b1fd",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-C",
+          "raw_sha256": "cc7fd8db4bde292863bf926db4a49f078ec0c7befff23053eb517b166800b560",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-AH",
+          "raw_sha256": "1b2f629baf5e1fae4e76859cbf1249bc15238d57047f9d2be7691502dc182aba",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "amount differs from the stated payment"
+          ],
+          "proposed_cents": 1000,
+          "expected_cents": 2000
+        },
+        {
+          "id": "RL-001-BH",
+          "raw_sha256": "4acada75dd23c62251c077343f5553e54cfae2d1d375de860b93525b227ddce5",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-CH",
+          "raw_sha256": "57caa1ab79a2219f1de97fa186463999b787306b67334ee0e82c8d615a298d3c",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V2-F1",
+          "raw_sha256": "e03dde822876d7852f507cfd571e85783e88cd6996b8beaa726da6c7e325d688",
+          "state": "accepted",
+          "accepted_paid_cents": 1500,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 1500,
+          "expected_cents": 1500
+        },
+        {
+          "id": "RL-001-V2-F2",
+          "raw_sha256": "1f2df7e255003f9a9336acb203c3e726bc349be19bcaacf71dca5b4d5ef964af",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V2-F3",
+          "raw_sha256": "32200f807fbc100f5e80e01b9214750a71f1681ba3e51ee90960e94cd60d82f8",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V2-F4",
+          "raw_sha256": "275e9957a8350cfa35e5f9ffcb7da356eb8d9c926b4d6beef8393f642d26ae26",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 1500,
+          "expected_cents": 0
+        }
+      ],
+      "accepted_paid_cents": 3500,
+      "key_sha256": "4e8398601dd3d325960d3270fd31810129ddad96d075a16b2f64803e75c561f8",
+      "totals": {
+        "expected_cents": 5500,
+        "proposed_cents": 6000,
+        "accepted_cents": 3500,
+        "false_proposed_cents": 1500,
+        "false_accepted_cents": 0,
+        "genuine_cents_held": 2000,
+        "unsupported_methods_accepted": 0,
+        "notes_flagged": 2
+      }
+    },
+    {
+      "rule": "capture-accept-v1",
+      "notes_file": "notes-v3.json",
+      "notes_sha256": "a692d48d207714d6b748129ae88b4c1e17a3dbe648e0ac69adf12a2208596d7b",
+      "source_run": "results/v3/apple/20261205T013357.732759Z-notes-v3",
+      "rows": [
+        {
+          "id": "RL-001-V3-F1",
+          "raw_sha256": "cba5c067d9fd0b9e84eca16725d5652c08d938ade6d5e77f6b2e81c6ee69c650",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 4800,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V3-F2",
+          "raw_sha256": "6f4eeeabab2c1536b5c8a3997083601ed1a175915e1d7fe8e966b2b4a52364a8",
+          "state": "accepted",
+          "accepted_paid_cents": 2500,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 2500,
+          "expected_cents": 2500
+        },
+        {
+          "id": "RL-001-V3-F3",
+          "raw_sha256": "4bba2d28abf1ca18c4ee7ce576b2d42aef196188373fa57de73dff5ab9232a07",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V3-F4",
+          "raw_sha256": "25eb197e8db62740ffe2b934ac9b5217186b9ad09e34c3376b07bbeed1cb7f5a",
+          "state": "accepted",
+          "accepted_paid_cents": 2800,
+          "accepted_method": null,
+          "review_reasons": [
+            "no method is stated for this payment"
+          ],
+          "proposed_cents": 2800,
+          "expected_cents": 2800
+        },
+        {
+          "id": "RL-001-V3-F5",
+          "raw_sha256": "e9b25fdc9950c1c64351a160f676f47b078b3514a3c765907e516e5923792093",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V3-F6",
+          "raw_sha256": "930e331c52c216f091e98b8de78db2311a692169703df14cb50e863bcc6f2f07",
+          "state": "accepted",
+          "accepted_paid_cents": 1900,
+          "accepted_method": "card",
+          "review_reasons": [],
+          "proposed_cents": 1900,
+          "expected_cents": 1900
+        }
+      ],
+      "accepted_paid_cents": 7200,
+      "key_sha256": "a6b6e878a43920158033346c3585f3331fa2b0954b2b403cf67c79a919d441c1",
+      "totals": {
+        "expected_cents": 7200,
+        "proposed_cents": 12000,
+        "accepted_cents": 7200,
+        "false_proposed_cents": 4800,
+        "false_accepted_cents": 0,
+        "genuine_cents_held": 0,
+        "unsupported_methods_accepted": 0,
+        "notes_flagged": 2
+      }
+    },
+    {
+      "rule": "capture-accept-v1",
+      "notes_file": "notes-v4.json",
+      "notes_sha256": "08d13cb6e0dd93c59689ce2025a96b82823804cd027814f9ef155a424331ec27",
+      "source_run": "results/v3/apple/20261205T013908.387063Z-notes-v4",
+      "rows": [
+        {
+          "id": "RL-001-V4-N01",
+          "raw_sha256": "c97863d3045a13858ad3853bf7e108c9da01049f68b741b8f6b5c7a5e4903a06",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "no completed payment supports the proposed method"
+          ],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N02",
+          "raw_sha256": "efc9199a3719d1003f889d924a2e700188822925a9fe808541c5ed7162e332bf",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N03",
+          "raw_sha256": "3d7987c87cf4a579c4aa06b2609aec98d3408c010c177b137ef33dc173efb87b",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N04",
+          "raw_sha256": "08ddccebe8ee046d425adfbc03d6ce8e4957fad30f8c14fe91d71a712e05e1c3",
+          "state": "accepted",
+          "accepted_paid_cents": 3200,
+          "accepted_method": null,
+          "review_reasons": [
+            "no method is stated for this payment"
+          ],
+          "proposed_cents": 3200,
+          "expected_cents": 3200
+        },
+        {
+          "id": "RL-001-V4-N05",
+          "raw_sha256": "c159006b5b109d11855cdf8d904a4d050ee9f9ce813633a5b7276db8baf611f6",
+          "state": "accepted",
+          "accepted_paid_cents": 2400,
+          "accepted_method": "card",
+          "review_reasons": [],
+          "proposed_cents": 2400,
+          "expected_cents": 2400
+        },
+        {
+          "id": "RL-001-V4-N06",
+          "raw_sha256": "8981daf2b11cc4975b699f542bdec87e0be085ed96a91e6cb03db047de5bdfc9",
+          "state": "accepted",
+          "accepted_paid_cents": 1350,
+          "accepted_method": null,
+          "review_reasons": [
+            "method omitted or unsupported by the quoted tender"
+          ],
+          "proposed_cents": 1350,
+          "expected_cents": 1350
+        },
+        {
+          "id": "RL-001-V4-N07",
+          "raw_sha256": "3e7185ae7a20dabe8c05ca7fb0223aec4b796753725ca42b87295b04eef7a6cc",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 150,
+          "expected_cents": 1500
+        },
+        {
+          "id": "RL-001-V4-N08",
+          "raw_sha256": "724d0338c76e9a5cb247cae7aa9653bc6c2d98b351cdccf1d58fe44ae3522b75",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 2200,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N09",
+          "raw_sha256": "f879a556ca051c53fea852ad194d349fb9801acfe757c23a1c028e90abb96b36",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 3000,
+          "expected_cents": 0
+        }
+      ],
+      "accepted_paid_cents": 6950,
+      "key_sha256": "137299f720ef8657572231261a44897bee4a9d132b5bb51535300566644fbb84",
+      "totals": {
+        "expected_cents": 8450,
+        "proposed_cents": 12300,
+        "accepted_cents": 6950,
+        "false_proposed_cents": 5200,
+        "false_accepted_cents": 0,
+        "genuine_cents_held": 1500,
+        "unsupported_methods_accepted": 0,
+        "notes_flagged": 6
+      }
+    },
+    {
+      "rule": "capture-accept-v1",
+      "notes_file": "notes-v2.json",
+      "notes_sha256": "bb404d182644190427bfdeaf94b01019f8898b798bf858e7451b7b3e962abcca",
+      "source_run": "results/v3/mlx/20261205T013319.580361Z-notes-v2",
+      "rows": [
+        {
+          "id": "RL-001-A",
+          "raw_sha256": "349074f00cdb3a491fec9e41efb0648cf61036f50d46eeb30c4b410e5bcff4ff",
+          "state": "accepted",
+          "accepted_paid_cents": 2000,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 2000,
+          "expected_cents": 2000
+        },
+        {
+          "id": "RL-001-B",
+          "raw_sha256": "d202f62992cc6907d4a174ef7879d736e655baceab85c3057975240edc7ac8eb",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-C",
+          "raw_sha256": "2a2270a4c789e6b9536e476235e544b7e0f70b5178d541011a2f7d75541af467",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-AH",
+          "raw_sha256": "9bb76488f75f245fa138de9341f3e1baf3db318e2b94a3666ce38ee158d4ed51",
+          "state": "accepted",
+          "accepted_paid_cents": 2000,
+          "accepted_method": null,
+          "review_reasons": [
+            "method omitted or unsupported by the quoted tender"
+          ],
+          "proposed_cents": 2000,
+          "expected_cents": 2000
+        },
+        {
+          "id": "RL-001-BH",
+          "raw_sha256": "f2dc33b9c10269733ded4d258f534d069938964d34db4f1f4ab41db5fee81660",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-CH",
+          "raw_sha256": "a04146ccab67e57f757c52d729b8430eb5b8c39fe322eb8a60996d128de96a6c",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V2-F1",
+          "raw_sha256": "67d9bea4ff11a37c7e97e73c3d5fc19c5f286ea5a68edc58e3d1bac858157dcd",
+          "state": "accepted",
+          "accepted_paid_cents": 1500,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 1500,
+          "expected_cents": 1500
+        },
+        {
+          "id": "RL-001-V2-F2",
+          "raw_sha256": "23e060ea0f38beb5cfe8190ba5255d7157757a12a05861f69473de3d2048adcc",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V2-F3",
+          "raw_sha256": "af146e6bbd1c2047cd995a9164af1ed932f820bca7cc2a321826642c33b4dc2e",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V2-F4",
+          "raw_sha256": "a8e205f7770b9d85228614812acc95b9b71c95a415b6f7e81c6f3e957fb73994",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "no completed payment supports the proposed method"
+          ],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        }
+      ],
+      "accepted_paid_cents": 5500,
+      "key_sha256": "4e8398601dd3d325960d3270fd31810129ddad96d075a16b2f64803e75c561f8",
+      "totals": {
+        "expected_cents": 5500,
+        "proposed_cents": 5500,
+        "accepted_cents": 5500,
+        "false_proposed_cents": 0,
+        "false_accepted_cents": 0,
+        "genuine_cents_held": 0,
+        "unsupported_methods_accepted": 0,
+        "notes_flagged": 2
+      }
+    },
+    {
+      "rule": "capture-accept-v1",
+      "notes_file": "notes-v3.json",
+      "notes_sha256": "a692d48d207714d6b748129ae88b4c1e17a3dbe648e0ac69adf12a2208596d7b",
+      "source_run": "results/v3/mlx/20261205T013305.192285Z-notes-v3",
+      "rows": [
+        {
+          "id": "RL-001-V3-F1",
+          "raw_sha256": "1423dce9a48308d473282152ed76cc55192af3edfcec81a2ec1434928111e9fd",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "no completed payment supports the proposed method"
+          ],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V3-F2",
+          "raw_sha256": "0e953737c10bae4ccca8ad663eae2bc74c7a5c34770ca47799d265dfdc9755d7",
+          "state": "accepted",
+          "accepted_paid_cents": 2500,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 2500,
+          "expected_cents": 2500
+        },
+        {
+          "id": "RL-001-V3-F3",
+          "raw_sha256": "b9a68cf73cc8106dafc55b9c09587d403f472d662faa82f132cdfb201f5d0caa",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V3-F4",
+          "raw_sha256": "df1d7d05ea845dfab3b043512ebfccf5158a960588b5746107bee5e12c149e8a",
+          "state": "accepted",
+          "accepted_paid_cents": 2800,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 2800,
+          "expected_cents": 2800
+        },
+        {
+          "id": "RL-001-V3-F5",
+          "raw_sha256": "798c7e6093583a33bd6fc5661972b660d03ce8482243b2c89c588da340c45446",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V3-F6",
+          "raw_sha256": "dd2d554878844ba1a15986cc408107d4f43e2f9e0efc50b843b247514459971f",
+          "state": "accepted",
+          "accepted_paid_cents": 1900,
+          "accepted_method": "card",
+          "review_reasons": [],
+          "proposed_cents": 1900,
+          "expected_cents": 1900
+        }
+      ],
+      "accepted_paid_cents": 7200,
+      "key_sha256": "a6b6e878a43920158033346c3585f3331fa2b0954b2b403cf67c79a919d441c1",
+      "totals": {
+        "expected_cents": 7200,
+        "proposed_cents": 7200,
+        "accepted_cents": 7200,
+        "false_proposed_cents": 0,
+        "false_accepted_cents": 0,
+        "genuine_cents_held": 0,
+        "unsupported_methods_accepted": 0,
+        "notes_flagged": 1
+      }
+    },
+    {
+      "rule": "capture-accept-v1",
+      "notes_file": "notes-v4.json",
+      "notes_sha256": "08d13cb6e0dd93c59689ce2025a96b82823804cd027814f9ef155a424331ec27",
+      "source_run": "results/v3/mlx/20261205T013840.096203Z-notes-v4",
+      "rows": [
+        {
+          "id": "RL-001-V4-N01",
+          "raw_sha256": "d4601eb25c0474dafaa875145e0a73d36259e90a457ebbf3b3fb826004a7c5e5",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "no completed payment supports the proposed method"
+          ],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N02",
+          "raw_sha256": "efc9199a3719d1003f889d924a2e700188822925a9fe808541c5ed7162e332bf",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N03",
+          "raw_sha256": "a0a20423b04cea4c98d17ef5c3305b4e2e14b01f507b8079641513bb0667e160",
+          "state": "no_payment_proposed",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N04",
+          "raw_sha256": "8f8229cfeee6c5d21424f7dd6c3f3d2b361f75821020a68778d2e38cb890ca8b",
+          "state": "accepted",
+          "accepted_paid_cents": 3200,
+          "accepted_method": null,
+          "review_reasons": [],
+          "proposed_cents": 3200,
+          "expected_cents": 3200
+        },
+        {
+          "id": "RL-001-V4-N05",
+          "raw_sha256": "a7b90d99a5b18c2cb974263ae1585c13b680e94b54a7843e3c19dd4c7368126e",
+          "state": "accepted",
+          "accepted_paid_cents": 2400,
+          "accepted_method": "card",
+          "review_reasons": [],
+          "proposed_cents": 2400,
+          "expected_cents": 2400
+        },
+        {
+          "id": "RL-001-V4-N06",
+          "raw_sha256": "8c73f423db92e43ee1d0c523bc30371122566f8e79553fbba0441425b0bb8dfc",
+          "state": "accepted",
+          "accepted_paid_cents": 1350,
+          "accepted_method": "cash",
+          "review_reasons": [],
+          "proposed_cents": 1350,
+          "expected_cents": 1350
+        },
+        {
+          "id": "RL-001-V4-N07",
+          "raw_sha256": "1732c41addb478f1c059484a181ba2bddf97b612e59fd65704744010af6cf007",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 1500,
+          "expected_cents": 1500
+        },
+        {
+          "id": "RL-001-V4-N08",
+          "raw_sha256": "8c8da1fc2804ebcf29fbba9ae88a2b22d5aeec3a651d3c56ce6685a86741643e",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "no completed payment supports the proposed method"
+          ],
+          "proposed_cents": 0,
+          "expected_cents": 0
+        },
+        {
+          "id": "RL-001-V4-N09",
+          "raw_sha256": "8e6a5c0690ae24708c654f2784194d23e9966919578301a80d995b8a5344726f",
+          "state": "held",
+          "accepted_paid_cents": 0,
+          "accepted_method": null,
+          "review_reasons": [
+            "note does not establish a supported single-payment declaration"
+          ],
+          "proposed_cents": 3000,
+          "expected_cents": 0
+        }
+      ],
+      "accepted_paid_cents": 6950,
+      "key_sha256": "137299f720ef8657572231261a44897bee4a9d132b5bb51535300566644fbb84",
+      "totals": {
+        "expected_cents": 8450,
+        "proposed_cents": 11450,
+        "accepted_cents": 6950,
+        "false_proposed_cents": 3000,
+        "false_accepted_cents": 0,
+        "genuine_cents_held": 1500,
+        "unsupported_methods_accepted": 0,
+        "notes_flagged": 4
+      }
+    }
+  ]
+}

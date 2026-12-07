@@ -1,0 +1,9 @@
+{
+  "S1": {"needs_attention": false, "must_cite": [], "must_name_dates": []},
+  "S2": {"needs_attention": true, "must_cite": ["s2-r2", "s2-r3", "b2-r2", "b2-r3"], "must_name_dates": []},
+  "S3": {
+    "needs_attention": true,
+    "must_cite": [],
+    "must_name_dates": ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30"]
+  }
+}

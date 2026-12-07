@@ -1,0 +1,1 @@
+{"amount_cents": 1500, "purpose": "bike repair", "payment_status": "paid", "status_evidence": "I have cash with me", "payment_method": "cash", "method_evidence": "I have cash with me"}

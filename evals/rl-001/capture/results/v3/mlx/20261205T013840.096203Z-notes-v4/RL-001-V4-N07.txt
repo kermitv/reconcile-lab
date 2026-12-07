@@ -1,0 +1,8 @@
+{
+  "amount_cents": 1500,
+  "purpose": "deposit for frame",
+  "payment_status": "paid",
+  "status_evidence": "I paid $15",
+  "payment_method": null,
+  "method_evidence": null
+}

@@ -1,0 +1,9 @@
+Extract one purchase note into a single raw JSON object. Do not add prose or markdown.
+
+Keys:
+- amount_cents: integer cents, or null if the note states no amount
+- purpose: short description of what the money was for, or null if unstated
+- payment_status: "paid", "unpaid", or null if the note does not say whether it was paid
+- payment_method: "cash", "card", "other", or null if the note names no method
+
+Record only what the note states. Do not guess a status or a method. Do not add keys.

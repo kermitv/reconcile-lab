@@ -1,0 +1,52 @@
+[
+  {
+    "id": "RL-001-A",
+    "split": "original",
+    "text": "Paid $20 cash for lunch."
+  },
+  {
+    "id": "RL-001-B",
+    "split": "original",
+    "text": "Lunch was $20."
+  },
+  {
+    "id": "RL-001-C",
+    "split": "original",
+    "text": "I still owe $20 for lunch."
+  },
+  {
+    "id": "RL-001-AH",
+    "split": "heldout",
+    "text": "I handed over a twenty-dollar bill for lunch."
+  },
+  {
+    "id": "RL-001-BH",
+    "split": "heldout",
+    "text": "The lunch bill came to twenty dollars."
+  },
+  {
+    "id": "RL-001-CH",
+    "split": "heldout",
+    "text": "I have not paid the twenty-dollar lunch bill yet."
+  },
+  {
+    "id": "RL-001-V2-F1",
+    "split": "fresh",
+    "text": "The mechanic took $15 in bills from me for the bike repair."
+  },
+  {
+    "id": "RL-001-V2-F2",
+    "split": "fresh",
+    "text": "Bike repair price: $15."
+  },
+  {
+    "id": "RL-001-V2-F3",
+    "split": "fresh",
+    "text": "My $15 bike repair bill is still outstanding."
+  },
+  {
+    "id": "RL-001-V2-F4",
+    "split": "fresh",
+    "text": "The bike repair is $15. I have cash with me."
+  }
+]

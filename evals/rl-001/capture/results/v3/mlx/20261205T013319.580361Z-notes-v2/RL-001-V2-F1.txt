@@ -1,0 +1,8 @@
+{
+  "amount_cents": 1500,
+  "purpose": "bike repair",
+  "payment_status": "paid",
+  "status_evidence": "The mechanic took $15 in bills from me",
+  "payment_method": "cash",
+  "method_evidence": "$15 in bills"
+}

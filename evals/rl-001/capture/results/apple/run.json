@@ -1,0 +1,20 @@
+{
+  "device": "MacBook Pro",
+  "model_identifier": "Mac17,6",
+  "chip": "Apple M5 Max",
+  "memory_gb": 128,
+  "os": "macOS 27.2.1 (26B131)",
+  "model": "SystemLanguageModel.default",
+  "model_available": true,
+  "prompt_version": "capture-v1",
+  "network": "on-device system model was requested; Wi-Fi was not turned off, so radio-off was not tested",
+  "human_review_time": "not observed",
+  "timing": [
+    {"id": "RL-001-A", "seconds": 1.172},
+    {"id": "RL-001-B", "seconds": 0.674},
+    {"id": "RL-001-C", "seconds": 0.665},
+    {"id": "RL-001-AH", "seconds": 0.611},
+    {"id": "RL-001-BH", "seconds": 0.635},
+    {"id": "RL-001-CH", "seconds": 0.654}
+  ]
+}
