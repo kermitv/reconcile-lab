@@ -2,6 +2,8 @@
 
 Experiments with local MLX for matching a bank transaction to an app transaction.
 
+With thinking off, the local models matched the opposite-sign Amazon row, while Grok 4.7 correctly left it empty.
+
 Scored results for the simple tasks and the harder cases are in [docs/results.md](docs/results.md).
 
 ## Setup

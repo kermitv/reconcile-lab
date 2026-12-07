@@ -1,5 +1,7 @@
 # Results
 
+With thinking off, the local models matched the opposite-sign Amazon row, while Grok 4.7 correctly left it empty.
+
 Scored on an M5 Max. Local times are wall-clock seconds for one request after the model was already loaded. Grok times include the network. Resident memory is the server process during the simple-case run. Grok has no local resident size.
 
 `pass` means the bank and app ids matched the rule for that case. `fenced` means those ids were right and the reply was wrapped in a markdown fence instead of a raw JSON array. A fence is a contract miss: the reconcile prompt asks for the array alone.
@@ -40,6 +42,8 @@ Qwen4 is the only model that was run this way on these files. `scripts/reconcile
 | Sign flip | 1024 | pass, fenced | 11.138 |
 
 With thinking on, Qwen4 left the opposite-sign Amazon pair empty. That is the sign-flip pass.
+
+A sign-flip call with thinking on and a 2048-token cap recovered that refusal in 11.2s: the opposite-sign Amazon row stayed empty, and the reply was fenced.
 
 ### Thinking off, warmed, cap 2048
 
