@@ -2,6 +2,15 @@
 
 Experiments with local MLX for bank/app transaction reconciliation.
 
+## Why this exists
+
+This lab tests whether a recent local mixture-of-experts model, Qwen4-35B-A3B, can handle bank-to-app matching for a personal finance app.
+
+- Qwen4 4-bit matched every link on the harder cases.
+- It used about 25 GB resident on an M5 Max.
+- It still fences most replies and spends heavy tokens on reasoning.
+- Qwen2.5-Coder and Grok 4.7 stayed raw JSON.
+
 ## Setup
 - Copy `mlx.env.example` to `mlx.env` and set `MLX_MODEL` to a Hugging Face repo id or a local model directory. Set `MLX_VENV` if `mlx-lm` is not installed in `.venv`.
 - `./start-mlx.sh` serves that model on port 8080 (`MLX_PORT` to change it).
