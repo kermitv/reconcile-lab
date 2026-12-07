@@ -9,8 +9,8 @@ This lab tests whether a recent local mixture-of-experts model, Qwen4-35B-A3B, c
 | Model | Date near-miss | Duplicates | Sign flip | Format |
 |---|---|---|---|---|
 | Qwen4-35B-A3B 4-bit | pass at 2048 tokens | pass, fenced | pass, fenced | ~25 GB on an M5 Max; reasoning filled the 300- and 1024-token caps on the date case |
-| Qwen2.5-Coder | not run | not run | not run | raw JSON on the four bake-off tasks |
-| Grok 4.7 | not run | not run | not run | raw JSON on the four bake-off tasks |
+| Qwen2.5-Coder | pass, raw | pass, raw | fail, linked the opposite sign | raw JSON at 1024 tokens; no token-cap miss |
+| Grok 4.7 | pass, raw | pass, raw | pass, raw | raw JSON at 1024 tokens; no token-cap miss |
 
 ## Setup
 - Copy `mlx.env.example` to `mlx.env` and set `MLX_MODEL` to a Hugging Face repo id or a local model directory. Set `MLX_VENV` if `mlx-lm` is not installed in `.venv`.
